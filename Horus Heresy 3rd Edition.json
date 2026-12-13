@@ -10724,7 +10724,7 @@
               {
                 "name": "High Command",
                 "id": "ba71-3bc8-fbf9-b695",
-                "hidden": true,
+                "hidden": false,
                 "targetId": "d9a6-9b5f-b18a-4d63",
                 "constraints": [{"id": "a9f8-7517-de0a-4edb", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 0}]
               },
