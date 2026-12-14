@@ -651,7 +651,7 @@
           }
         ]
       },
-      {"name": "Fortification", "id": "7e2f-62cf-4e42-9e13", "hidden": false},
+      {"name": "Fortification", "id": "7e2f-62cf-4e42-9e13", "hidden": false, "icon": "icons/categories/fortification.webp"},
       {
         "name": "Clade Operative",
         "id": "335a-5a90-3b7c-c034",
