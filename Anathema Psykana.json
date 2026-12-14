@@ -195,7 +195,7 @@
         "import": true,
         "targetId": "3833-2f09-7ec7-b5f5",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "War Engine - Thanatar Siege Maniple only", "id": "fd6f-81e7-fd73-4cd4", "primary": true, "targetId": "64d7-855f-726b-803f"}],
+        "categoryLinks": [{"name": "War-engine - Thanatar Siege Maniple only", "id": "fd6f-81e7-fd73-4cd4", "primary": true, "targetId": "64d7-855f-726b-803f"}],
         "infoLinks": [{"name": "Vagus", "id": "ff08-6057-4184-07b8", "hidden": false, "targetId": "b713-a3cb-67da-5bb6", "type": "profile"}],
         "modifierGroups": [
           {
