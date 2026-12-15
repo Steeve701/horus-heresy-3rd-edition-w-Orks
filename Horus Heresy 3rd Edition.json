@@ -19,13 +19,15 @@
         "name": "Allegiance",
         "id": "c408-52f1-b632-4c82",
         "hidden": false,
+        "icon": "icons/categories/allegiance.webp",
         "page": "279",
         "publicationId": "7d63-5df4-c656-52de"
       },
       {
         "name": "Armour",
         "id": "643a-1012-bd51-6537",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/armour.webp"
       },
       {
         "name": "Asset",
@@ -35,37 +37,44 @@
       {
         "name": "Command",
         "id": "6dbf-654a-f06f-2d69",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/command.webp"
       },
       {
         "name": "Elites",
         "id": "5d5e-958f-e388-50b5",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/elites.webp"
       },
       {
         "name": "Fast Attack",
         "id": "cf96-8891-3f9a-8921",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/fast-attack.webp"
       },
       {
         "name": "Heavy Assault",
         "id": "3235-bd79-e9b1-60fa",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/heavy-assault.webp"
       },
       {
         "name": "Heavy Transport",
         "id": "52d0-8b78-439e-18e5",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/heavy-transport.webp"
       },
       {
         "name": "High Command",
         "id": "d9a6-9b5f-b18a-4d63",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/high-command.webp"
       },
       {
         "name": "Lord of War",
         "id": "a46f-a465-0ead-d6b8",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/lord-of-war.webp"
       },
       {
         "name": "Primary Detachment",
@@ -95,32 +104,38 @@
       {
         "name": "Recon",
         "id": "2b65-a3f2-620a-dc58",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/recon.webp"
       },
       {
         "name": "Retinue",
         "id": "a38e-50ff-310f-f19e",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/retinue.webp"
       },
       {
         "name": "Support",
         "id": "345f-9ba6-9b02-ed5c",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/support.webp"
       },
       {
         "name": "Transport",
         "id": "d162-4711-5d60-0a48",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/transport.webp"
       },
       {
         "name": "Troops",
         "id": "88e6-d373-4152-0dd8",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/troops.webp"
       },
       {
         "name": "War-engine",
         "id": "2499-7239-685f-8465",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/war-engine.webp"
       },
       {
         "name": "Warlord",
@@ -409,6 +424,8 @@
             "id": "a7d3-aaa8-8179-33d1",
             "description": "The following Rules apply to all Models with the Automata Type:\n\n\n- Models with the Automata Type cannot gain any Tactical Statuses and are considered to automatically pass any Check made to avoid gaining a Tactical Status. However, if a Unit that contains any Models with the Automata Type also includes any Models that do not have the Automata Type, that Check must be made using the Characteristics of one of the Models that does not have the Automata Type and is not automatically passed.\n- When targeting a Unit that includes any Models with the Automata Type, the effects of the Poisoned (X) Special Rule only trigger on a Wound Test with a result of a '6' before modifiers are applied, regardless of the value of X for that variant of the Special Rule.\n- A Unit that includes one or more Models with the Automata Type may not make Reactions.",
             "hidden": false,
+            "page": "175",
+            "publicationId": "7d63-5df4-c656-52de",
             "alias": [
               "Automata"
             ]
@@ -474,7 +491,9 @@
             "name": "Rapid Sub-Type",
             "id": "8872-e95d-dcd2-19d5",
             "description": "- A Model with this Sub-Type may Rush - however the additional distance moved when Rushing is not determined by an Initiative Characteristic, but is always an additional 6\".\n- When Rushing, a Model with this Sub-Type may make Shooting Attacks, but all Shooting Attacks are made as Snap Shots. A Model with this Sub-Type may not make multiple Shooting Attacks in the same Turn as one where it Rushes.\n- A Model with both this Sub-Type and the Transport Sub-Type, that the Controlling Player chooses to Rush in a Turn, may not Disembark any Models in the same Turn (unless required to make an Emergency Disembarkation by another Rule or Special Rule).",
-            "hidden": false
+            "hidden": false,
+            "page": "223",
+            "publicationId": "7d63-5df4-c656-52de"
           }
         ]
       },
@@ -488,6 +507,8 @@
             "id": "263f-be63-a120-1f2f",
             "description": "The following Rules apply to all Models with the Unstoppable Sub-Type:\n• A Unit comprised entirely of Models with this Sub-Type is never Locked in Combat, and during the Movement Phase may move normally even if there is an enemy Model in Base Contact with it. Enemy Models in Base Contact with such a Model in the Assault Phase may attack it as thought they were Locked in Combat and engaged with it.\n• A Model with this Sub-Type may move through enemy Models if it began the Movement Phase in Base Contact with one or move enemy Models - but may not end a move in the Movement Phase in Base Contact with an enemy Model.\n• A Model with this Sub-Type may never Embark on a Model with the Transport Sub-Type, even if another Special Rule would allow it to do so.\n• While there are one or more enemy Models in Base Contact with a Model with this Sub-Type, the Model with this Sub-Type may not make Shooting Attacks, even though it does not count as being Locked in Combat.",
             "hidden": false,
+            "page": "68",
+            "publicationId": "4dc3-3347-238d-99b5",
             "alias": [
               "Unstoppable"
             ]
@@ -524,6 +545,8 @@
             "id": "17e4-e94d-099b-f44b",
             "description": "The following Rules apply to all Models with the Super-Heavy Sub-Type\n\n\n- Models with this Sub-Type are not affected by Difficult Terrain or Dangerous Terrain, but may still neither pass through nor end their move in Impassable Terrain.\n- A Model with this Sub-Type always gains any benefits for having remained Stationary when making Shooting Attacks, regardless of whether the Model moved in the Preceding Movement Phase.\n- When making multiple Shooting Attacks in the same Shooting Phase, a Model with this Sub-Type does not have to make all attacks as Snap Shots.\n- A Model with this Sub-Type may only make Reactions in response to actions undertaken by Units that contain one or more Models with the Paragon Type, Super-Heavy Sub-Type, Knight Sub-Type or Titan Sub-Type.\n- When a player is instructed to roll on the Vehicle Damage Table for a Model with this Sub-Type, no roll is made. Instead , the Model loses a single Hull Point.\n- If a Model with this Sub-Type has a Transport Capacity, then it may transport any number of Units, so long as the number of Models in the transported Units does not exceed the Vehicle's Transport Capacity.",
             "hidden": false,
+            "page": "223",
+            "publicationId": "7d63-5df4-c656-52de",
             "alias": [
               "Super-Heavy"
             ]
@@ -540,6 +563,8 @@
             "id": "ff09-959b-1777-c8b9",
             "description": "- Whilst on the Battlefield, a Model with the Flyer Sub-Type does not block Line of Sight or the Movement of any Model.\n- When moving a Model with the Flyer Sub-Type, ignore all Terrain effects and Rules. However, a Model with the Flyer Sub-Type may still not end a move in or on Impassable Terrain, a Terrain Feature, or a Building.\n- Models with the Flyer Sub-Type may move through Models with the Vehicle Type, but never inflict Hits on enemy Units they move through and are never eligible to be the Target of the Death or Glory Advanced Reaction.\n- No Model of any kind may join a Unit that includes a Model with the Flyer Sub-Type.\n- A Model with the Flyer Sub-Type can never gain any Tactical Statuses and ignores any Rules that would force it to do so.\n- A Model with the Flyer Sub-Type may never be Locked in Combat or attacked in any way during the Assault Phase and may not be targeted by attacks made using a Melee Weapon.\n- A Model with the Flyer Sub-Type may never make a Reaction of any kind, unless that Reaction specifically states it may be made by Models with the Flyer Sub-Type - but can be targeted by Reactions.\n- When a Player is instructed to roll on the Vehicle Damage Table for a Model with this Sub-Type, no roll is made. Instead, the Model loses a single Hull Point.",
             "hidden": false,
+            "page": "224",
+            "publicationId": "7d63-5df4-c656-52de",
             "alias": [
               "Flyer"
             ]
@@ -572,7 +597,8 @@
       {
         "name": "Command - Optae Only",
         "id": "ee42-a241-c364-489d",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/command.webp"
       },
       {
         "name": "The Hammer of Olympia Unlock",
@@ -662,7 +688,8 @@
       {
         "name": "Army Configuration",
         "id": "abfa-86ab-1726-077a",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/allegiance.webp"
       },
       {
         "name": "Veletaris Tercio Unlock",
@@ -732,117 +759,140 @@
       {
         "name": "Support - Apothecary Only",
         "id": "4a48-9154-40d8-d6b7",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/support.webp"
       },
       {
         "name": "Support - Techmarine Only",
         "id": "103f-d00d-f8cf-52de",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/support.webp"
       },
       {
         "name": "Recon - Reconnaissance Squad Only",
         "id": "f8c3-f44e-569f-4418",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/recon.webp"
       },
       {
         "name": "Support - Rapier Battery Only",
         "id": "b59d-a86f-b951-9f06",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/support.webp"
       },
       {
         "name": "Armour - Arquitor or Vindicator Only",
         "id": "eb97-692e-8c90-1622",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/armour.webp"
       },
       {
         "name": "Support - Dreadwing or Rapier Only",
         "id": "d52d-47c6-e17a-9e35",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/support.webp"
       },
       {
         "name": "Recon - Outrider Squads Only",
         "id": "a8bc-a4af-e5b3-2684",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/recon.webp"
       },
       {
         "name": "Elites - Seeker Squads Only",
         "id": "6ab9-f648-a6de-e2e8",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/elites.webp"
       },
       {
         "name": "Troops - Grey Slayer Packs Only",
         "id": "a4aa-d941-3aab-a81b",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/troops.webp"
       },
       {
         "name": "Fast Attack - Scimitar Jetbike Squadrons only",
         "id": "eaec-7669-f5ba-3ad9",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/fast-attack.webp"
       },
       {
         "name": "Troops - Breacher Squads Only",
         "id": "2b63-c3cd-b88c-a465",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/troops.webp"
       },
       {
         "name": "Troops - Assault Squads Only",
         "id": "5091-8467-38f9-a6fb",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/troops.webp"
       },
       {
         "name": "Elites - Dawnbreaker Cohorts or Veteran Assault Squads Only",
         "id": "97b0-7a9b-b549-18b4",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/elites.webp"
       },
       {
         "name": "Command - Praevian Only",
         "id": "7c8e-52bb-951b-9c7f",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/command.webp"
       },
       {
         "name": "Heavy Transport - Land Raider Carrier or Spartan Only",
         "id": "6b8d-15cd-2d41-9709",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/heavy-transport.webp"
       },
       {
         "name": "Armour - Predator or Vindicator Only",
         "id": "bde9-c2c4-611e-7fb7",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/armour.webp"
       },
       {
         "name": "Elites - Veteran Assault Squads or Dark Fury Squads Only",
         "id": "2e9d-4d50-d9f1-0fcf",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/elites.webp"
       },
       {
         "name": "Armour - Arquitor Bombard Only",
         "id": "b58f-c88f-6b2e-02b1",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/armour.webp"
       },
       {
         "name": "Troops - Terror Squads Only",
         "id": "6e0b-c31d-739b-d9cc",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/troops.webp"
       },
       {
         "name": "Retinue - Cataphractii or Tartaros Command Squads Only",
         "id": "637c-2d13-1879-9655",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/retinue.webp"
       },
       {
         "name": "Heavy Assault - Cataphractii or Tartaros Only",
         "id": "6cc6-9558-dd27-949f",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/heavy-assault.webp"
       },
       {
         "name": "Heavy Assault - Rampager Squads Only",
         "id": "91f0-1b91-0a9a-c542",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/heavy-assault.webp"
       },
       {
         "name": "Elites - Seeker Squads or Headhunter Kill Teams Only",
         "id": "5c0d-4d49-44e2-0a99",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/elites.webp"
       },
       {
         "name": "Cohort Additional Detachment",
@@ -873,69 +923,82 @@
       {
         "name": "Elites - Veletaris units only",
         "id": "8dce-eb64-ec33-0b51",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/elites.webp"
       },
       {
         "name": "Support - Hermes Veletaris units only",
         "id": "c480-7340-9da9-d9ac",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/support.webp"
       },
       {
         "name": "Troops - Lasrifle Section Units only",
         "id": "f006-dd7c-6753-f732",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/troops.webp"
       },
       {
         "name": "Recon - Hermes Light Sentinel Squadron units only",
         "id": "b367-e724-5450-9e45",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/recon.webp"
       },
       {
         "name": "Support - Rapier Section, Basilisk Artillery Tank or Medusa Artillery tank units only",
         "id": "ada1-aac4-9802-9c3d",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/support.webp"
       },
       {
         "name": "Armour - Leman Russ Strike, Leman Russ Assault or Malcador Heavy tank units only",
         "id": "5725-7f8c-f02e-4df6",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/armour.webp"
       },
       {
         "name": "War-engine - Aethon Heavy Sentinel Squadron units only",
         "id": "5ee3-236d-c224-67aa",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/war-engine.webp"
       },
       {
         "name": "Elites - Domitar Battle Maniple Only",
         "id": "826c-7b05-0f62-8b16",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/elites.webp"
       },
       {
         "name": "Support - Castellax Battle Maniple Only",
         "id": "61eb-11e2-1592-3161",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/support.webp"
       },
       {
         "name": "Recon - Vorax Attack Maniple Only",
         "id": "0fb1-2125-2a33-b094",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/recon.webp"
       },
       {
         "name": "Fast Attack - Vultarax Stratos Squadron Only",
         "id": "7db9-74d1-6ba1-061e",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/fast-attack.webp"
       },
       {
         "name": "Troops - Tech-Priest unit only",
         "id": "3fda-dd8a-a6d5-b782",
         "comment": "Solar Auxilia - Iron Tercio",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/troops.webp"
       },
       {
         "name": "Support - Castellax Battle Maniple or Thallax Cohort Unit only",
         "id": "0fd5-6d2d-e2cc-d22a",
         "comment": "Solar Auxilia - Iron Tercio",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/support.webp"
       },
       {
         "name": "Master of Automata",
@@ -1001,7 +1064,8 @@
         "name": "Heavy Assault - Castellax Destructor Maniple only",
         "id": "d49e-048b-a8e2-ba52",
         "comment": "Solar Auxilia - Iron Tercio",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/heavy-assault.webp"
       },
       {
         "name": "Fortification Model Type",
@@ -1013,6 +1077,8 @@
             "id": "1498-b800-3984-286c",
             "description": "The following Rules apply to all Models with the Fortification Type:\n• A Model with the Fortification Type can never be moved by any Rule or effect after it has been Deployed.\n• A Model with the Fortification Type can never be placed into Reserves and must always be deployed at the start of a Battle.\n• A Model with the Fortification Type may never Hold, Control or Contest an Objective Marker of any kind.\n• A Model with the Fortification Type can never be affected by any kind of Status, including both Tactical Statuses and Cybertheurgic Statuses. However, such a Model can be affected by Cybertheurgic Rites that do not apply a Cybertheurgic Status.\n• A Unit that includes a Model with the Fortification Type may never be joined by any other Models of any Type.\n• A Model with the Fortification Type cannot make Reactions of any kind, unless a specific Sub-Type states otherwise.",
             "hidden": false,
+            "page": "191",
+            "publicationId": "5469-14da-d0a1-6092",
             "alias": [
               "Fortification"
             ]
@@ -1029,6 +1095,8 @@
             "id": "4e4e-7b92-cb21-86de",
             "description": "The following Rules apply to all Models with the Emplacement Sub-Type:\n• A Model with the Emplacement Sub-Type has a Ballistic Skill Characteristic and can make Shooting Attacks.\n• A Model with the Emplacement Sub-Type can have the Return Fire and Interceptor Reactions made for it",
             "hidden": false,
+            "page": "193",
+            "publicationId": "5469-14da-d0a1-6092",
             "alias": [
               "Emplacement"
             ]
@@ -1045,6 +1113,8 @@
             "id": "894b-4c1c-9e09-0ffc",
             "description": "The following Rules apply to all Models with the Bunker Sub-Type:\n• A Model with the Bunker Sub-Type has a Transport Capacity Characteristic.\n• Only Models with the Infantry Type that have no variant of the Bulky (X) Special Rule may Embark on a Model with the Bunker Sub-Type.\n• A Model with the Bunker Sub-Type can be Captured",
             "hidden": false,
+            "page": "193",
+            "publicationId": "5469-14da-d0a1-6092",
             "alias": [
               "Bunker"
             ]
@@ -1061,6 +1131,8 @@
             "id": "c363-0bc3-7cb7-6d63",
             "description": "The following Rules apply to all Models with the Structure Sub-Type:\n• A Model with the Structure Sub-Type can be Captured",
             "hidden": false,
+            "page": "193",
+            "publicationId": "5469-14da-d0a1-6092",
             "alias": [
               "Structure"
             ]
@@ -1070,7 +1142,8 @@
       {
         "name": "Fortification",
         "id": "7e2f-62cf-4e42-9e13",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/fortification.webp"
       },
       {
         "name": "Clade Operative",
@@ -1110,6 +1183,7 @@
         "name": "War-engine - Upgraded by The Iron-clad",
         "id": "d00a-e269-2ed3-8fc4",
         "hidden": true,
+        "icon": "icons/categories/war-engine.webp",
         "constraints": [
           {
             "id": "da1a-c79a-6c94-bcae",
@@ -1276,12 +1350,14 @@
       {
         "name": "Heavy Assault - Ursurax Cohorts Only",
         "id": "7998-5022-d11f-0524",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/heavy-assault.webp"
       },
       {
         "name": "Support - Thallax Cohort Only",
         "id": "8223-ebe8-2eac-2345",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/support.webp"
       },
       {
         "name": "Archmagos is Archimandrite",
@@ -1337,13 +1413,15 @@
         "name": "Transport - Logisticae",
         "id": "f34d-c79d-b3a4-f01c",
         "comment": "Ultramarine Logisticae",
-        "hidden": true
+        "hidden": true,
+        "icon": "icons/categories/transport.webp"
       },
       {
         "name": "Heavy Transport - Logisticae",
         "id": "6fc0-917e-44a4-a4da",
         "comment": "Ultramarines Logisticae",
-        "hidden": true
+        "hidden": true,
+        "icon": "icons/categories/heavy-transport.webp"
       },
       {
         "name": "Night Raptor Squad",
@@ -1353,12 +1431,14 @@
       {
         "name": "Elites - Veteran Assault Squads Only",
         "id": "2fed-0e3c-cc68-e4d4",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/elites.webp"
       },
       {
         "name": "Retinue - Praetorian Command Squad with Jump Packs Only",
         "id": "af7b-1fc6-d5b1-0841",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/retinue.webp"
       },
       {
         "name": "Ordinatus Sub-Type",
@@ -1370,6 +1450,8 @@
             "id": "4888-0346-c11f-ad8d",
             "description": "\"The following Rules apply to all Models with the Ordinatus Sub-Type:\n\n\n• Models with this Sub-Type are not affected in any way by Difficult Terrain or Dangerous Terrain, and may pass through Impassable Terrain as long as they do not end a Move on or within an area of Impassable Terrain.\n• When making multiple Shooting Attacks in the same Shooting Phase, a Model with this Sub-Type does not have to make all attacks as Snap Shots.\n• A Model with this Sub-Type is limited on when and which Reactions may be made for it.\n• The Rules for applying Damage to a Model with this Sub-Type vary from those used with other Models with the Vehicle Type.\n• The Rules for Shooting Attacks and Combats that involve Ordinatus are changed as noted in this addendum.\n• If a Model with this Sub-Type has a Transport Capacity, then it may transport any number of Units, so long as the number of Models in the transported Units does not exceed the Vehicle’s Transport Capacity.\n• A Model with this Sub-Type cannot gain any Tactical Statuses or Cybertheurgic Statuses.\n• A Model with this Sub-Type cannot be affected by any Psychic Weapon, Psychic Reaction or Psychic Power.\n• A Model with this Sub-Type may not be targeted by the Battlesmith (X) Special Rule.",
             "hidden": false,
+            "page": "187",
+            "publicationId": "5469-14da-d0a1-6092",
             "alias": [
               "Ordinatus"
             ]
@@ -1464,32 +1546,38 @@
       {
         "name": "Recon - Land Raider Explorator Only",
         "id": "1bc1-e6ff-d62e-398e",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/recon.webp"
       },
       {
         "name": "Elites - Myrmidax Only",
         "id": "cd91-8631-13b1-59d5",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/elites.webp"
       },
       {
         "name": "Elites - Automata Only",
         "id": "51e9-3e9e-3e09-f4c7",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/elites.webp"
       },
       {
         "name": "Support - Automata Only",
         "id": "6670-8971-59cb-b440",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/support.webp"
       },
       {
-        "name": "War-Engine - Automata Only",
+        "name": "War-engine - Automata Only",
         "id": "a212-e7c6-7b8c-f480",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/war-engine.webp"
       },
       {
         "name": "Command - Arcuitor Magesterium Only",
         "id": "d798-77b3-0f8e-d492",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/command.webp"
       },
       {
         "name": "Legiones Thallaxes",
@@ -1557,9 +1645,10 @@
         "hidden": false
       },
       {
-        "name": "War Engine - Contemptor Dreadnoughts Only",
+        "name": "War-engine - Contemptor Dreadnoughts Only",
         "id": "f817-34d5-598c-d196",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/war-engine.webp"
       },
       {
         "name": "Mortificator",
@@ -1604,7 +1693,8 @@
       {
         "name": "Heavy Assault - Ruinstorm Daemon Brutes Only",
         "id": "82f8-b131-f63b-840c",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/heavy-assault.webp"
       },
       {
         "name": "Brutes",
@@ -1712,18 +1802,21 @@
         "name": "Heavy Assault - Ogryn Brute Troop Units Only",
         "id": "6695-be57-c654-cbd3",
         "comment": "Militia",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/heavy-assault.webp"
       },
       {
         "name": "Heavy Assault - Daemon Brute Units Only",
         "id": "3997-20e2-b947-ad8d",
         "comment": "Militia",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/heavy-assault.webp"
       },
       {
         "name": "Support - Militia Medicae Only",
         "id": "bd8e-ac40-6016-738e",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/support.webp"
       },
       {
         "name": "Officer of the Line (3)",
@@ -1772,7 +1865,8 @@
         "name": "Recon - Cavalry Only",
         "id": "053a-4e53-7b12-b4ad",
         "comment": "Militia",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/recon.webp"
       },
       {
         "name": "Artificia Model Type",
@@ -1786,6 +1880,8 @@
             "id": "1262-6cfa-8d01-ff15",
             "description": "The following Rules apply to all Models with the Artificia Type:\n• Models with the Artificia Type cannot gain any Cybertheurgic Statuses, but can gain Tactical Statuses or other kinds of Status effects.\n• When targeting a Unit that includes any Models with the Artificia Type, the effects of the Poisoned (X) Special Rule only trigger on a Wound Test with a result of a ‘6’ before modifiers are applied, regardless of the value of X for that variant of the Special Rule.",
             "hidden": false,
+            "page": "82",
+            "publicationId": "5469-14da-d0a1-6092",
             "alias": [
               "Artificia"
             ]
@@ -1805,42 +1901,50 @@
       {
         "name": "Heavy Assault - Saturnine Only",
         "id": "7071-45ae-bdfe-9004",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/heavy-assault.webp"
       },
       {
         "name": "Heavy Assault - Cataphractii Only",
         "id": "833c-5bc6-bcc3-d147",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/heavy-assault.webp"
       },
       {
         "name": "Heavy Assault - Tartaros Only",
         "id": "a0d8-093f-bcbd-5ddd",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/heavy-assault.webp"
       },
       {
         "name": "Retinue - Saturnine Only",
         "id": "4757-3241-ca42-c64c",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/retinue.webp"
       },
       {
         "name": "Retinue - Cataphractii Only",
         "id": "308f-e6d5-9133-fdc0",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/retinue.webp"
       },
       {
         "name": "Retinue - Tartaros Only",
         "id": "2be1-bf88-59df-0338",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/retinue.webp"
       },
       {
         "name": "Support - Araknae Quad Accelerator Platform Units Only",
         "id": "9a5a-a469-c15d-380d",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/support.webp"
       },
       {
         "name": "Recon - Tarantula Battery Units Only",
         "id": "6177-f967-f944-a7bd",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/recon.webp"
       },
       {
         "name": "Master of Signals",
@@ -2020,7 +2124,8 @@
       {
         "name": "Command - Centurions Only",
         "id": "1429-f03a-e8a5-478c",
-        "hidden": true
+        "hidden": true,
+        "icon": "icons/categories/command.webp"
       },
       {
         "name": "Alone and Forgotten",
@@ -2353,9 +2458,10 @@
         "hidden": false
       },
       {
-        "name": "War Engine - Thanatar Siege Maniple only",
+        "name": "War-engine - Thanatar Siege Maniple only",
         "id": "64d7-855f-726b-803f",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/war-engine.webp"
       },
       {
         "name": "Battlefield Orphans",
@@ -2410,17 +2516,20 @@
       {
         "name": "Command - Discipline Master Cadre only",
         "id": "baa5-803e-1fc8-293d",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/command.webp"
       },
       {
         "name": "Troops - Infantry Troop or Levy Troop only",
         "id": "777c-2a47-2a20-153e",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/troops.webp"
       },
       {
         "name": "Support - Militia Medicae or Fire Support Troop only",
         "id": "c6d8-d70d-c56c-d801",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/support.webp"
       },
       {
         "name": "Alignment mismatch",
@@ -2430,22 +2539,26 @@
       {
         "name": "Command - Tzeentch only",
         "id": "1cca-b725-743f-e851",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/command.webp"
       },
       {
         "name": "Troops - Tzeentch only",
         "id": "5e69-359f-6bc1-6868",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/troops.webp"
       },
       {
         "name": "Support - Tzeentch only",
         "id": "8e14-b4d2-59c9-e474",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/support.webp"
       },
       {
         "name": "Fast Attack - Tzeentch only",
         "id": "6bea-2cb9-c6b9-d183",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/fast-attack.webp"
       },
       {
         "name": "Cohort Doctrine: Fateweaver Cohort",
@@ -2465,22 +2578,26 @@
       {
         "name": "Command - Slaanesh only",
         "id": "6b78-1ab8-6d76-0054",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/command.webp"
       },
       {
         "name": "Troops - Slaanesh only",
         "id": "db64-3f93-35f9-8b0f",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/troops.webp"
       },
       {
         "name": "Heavy Assault - Slaanesh only",
         "id": "9a66-9be2-1995-1bac",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/heavy-assault.webp"
       },
       {
         "name": "Fast Attack - Slaanesh only",
         "id": "6f0e-f0dc-a02b-fafb",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/fast-attack.webp"
       },
       {
         "name": "Cohort Doctrine: Sublime Cohort",
@@ -2490,17 +2607,20 @@
       {
         "name": "Lord of War - Transports only",
         "id": "657f-b4bf-b1bc-02e7",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/lord-of-war.webp"
       },
       {
         "name": "Command - with Battlesmith (X) only",
         "id": "d4c0-6b33-adf5-aa41",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/command.webp"
       },
       {
         "name": "High Command - with Battlesmith (X) only",
         "id": "10fd-793f-8c01-ecc2",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/high-command.webp"
       },
       {
         "name": "Golden Keshig",
@@ -2510,27 +2630,32 @@
       {
         "name": "Elites - Golden Keshig only",
         "id": "2425-4123-aa05-0c0e",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/elites.webp"
       },
       {
         "name": "Support - Kyzagan Assault Speeder Units only",
         "id": "47de-e0a7-79d6-d1ad",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/support.webp"
       },
       {
         "name": "High Command - Battlesmith or Decurion Magna only",
         "id": "80c1-b49d-ae67-3269",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/high-command.webp"
       },
       {
         "name": "Command - Battlesmith or Decurion only",
         "id": "20f7-dff3-810c-f7a7",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/command.webp"
       },
       {
         "name": "Support - Battlesmith or Vehicle only",
         "id": "0d7e-01ea-3b33-11e4",
-        "hidden": false
+        "hidden": false,
+        "icon": "icons/categories/support.webp"
       },
       {
         "name": "Command Decurion",
@@ -24263,7 +24388,7 @@
               {
                 "name": "High Command",
                 "id": "ba71-3bc8-fbf9-b695",
-                "hidden": true,
+                "hidden": false,
                 "targetId": "d9a6-9b5f-b18a-4d63",
                 "constraints": [
                   {
@@ -33890,7 +34015,7 @@
                 ]
               },
               {
-                "name": "War-Engine - Automata Only",
+                "name": "War-engine - Automata Only",
                 "id": "a81c-64d7-3fce-e184",
                 "hidden": false,
                 "targetId": "a212-e7c6-7b8c-f480",
@@ -43315,7 +43440,7 @@
                 "characteristics": [
                   {
                     "name": "Detachment Composition",
-                    "$text": "2 Troops (1 Prime)\n1 Support\n1 Heavy Assault\nTroops must be Assault Squad units",
+                    "$text": "2 Troops (1 Prime)\n1 Support\n1 Heavy Assault\nTroops may not be Assault Squad units",
                     "typeId": "ec3f-877b-f887-18b2"
                   }
                 ]
@@ -70422,7 +70547,9 @@
                 "name": "Iron Tercio",
                 "id": "d67e-d02f-4598-ed8a",
                 "description": "Units selected as part of this Detachment which contains both one or more Tech-priests and one or more Models with the Automata Type may Hold, Control and Contest Objectives.",
-                "hidden": false
+                "hidden": false,
+                "page": "16",
+                "publicationId": "adda-966f-f129-ed26"
               }
             ]
           },
@@ -73734,7 +73861,7 @@
                 ]
               },
               {
-                "name": "War Engine - Contemptor Dreadnoughts Only",
+                "name": "War-engine - Contemptor Dreadnoughts Only",
                 "id": "d306-f087-fb59-da87",
                 "hidden": false,
                 "targetId": "f817-34d5-598c-d196",
@@ -99313,6 +99440,12 @@
                     ]
                   }
                 ]
+              },
+              {
+                "name": "War-engine - Upgraded by The Iron-clad",
+                "id": "3a6e-82d3-a87d-3730",
+                "hidden": false,
+                "targetId": "d00a-e269-2ed3-8fc4"
               }
             ],
             "constraints": [
@@ -120675,7 +120808,7 @@
             ]
           },
           {
-            "name": "War Engine - Thanatar Siege Maniple only",
+            "name": "War-engine - Thanatar Siege Maniple only",
             "id": "3477-4313-cbc1-403b",
             "hidden": false,
             "targetId": "64d7-855f-726b-803f",
@@ -120985,7 +121118,6 @@
         "id": "0100-417d-f496-971d",
         "childForcesLabel": "Detachments",
         "hidden": false,
-        "publicationId": "c731-1e58-7a7f-930c",
         "categoryLinks": [
           {
             "name": "Allegiance",
@@ -141955,7 +142087,7 @@
         "publicationDate": "July 26, 2025",
         "publisher": "Warhammer: The Horus Heresy - Age of Darkness Rulebook",
         "publisherUrl": "https://www.warhammer.com/en-GB/shop/horus-heresy-age-of-darkness-rulebook-2025-eng",
-        "shortName": "CRB 3.0"
+        "shortName": "Rulebook"
       },
       {
         "name": "Liber Astartes: Loyalist Legiones Astartes Army Book",
@@ -141999,7 +142131,7 @@
         "hidden": false,
         "publicationDate": "July 26, 2025",
         "publisher": "Journal Tactica - The Isstvan V Dropsite Massacre (Part One)",
-        "shortName": "JT - Isstvan V pt.1"
+        "shortName": "Isstvan V pt.1"
       },
       {
         "name": "Legacies of the Age of Darkness",
@@ -142035,7 +142167,7 @@
         "publicationDate": "October 30th, 2025",
         "publisher": "Warhammer Community",
         "publisherUrl": "https://www.warhammer-community.com/en-gb/downloads/warhammer-the-horus-heresy/",
-        "shortName": "Militia: Legacies"
+        "shortName": "Militia"
       },
       {
         "name": "Legacies of the Age of Darkness: The Legiones Inductii",
@@ -142235,6 +142367,8 @@
         "name": "Medic!",
         "id": "f2f4-a5e4-fc21-805b",
         "hidden": false,
+        "page": "316",
+        "publicationId": "b905-0414-1057-bb34",
         "typeId": "c14c-ecfd-ea65-58c9",
         "typeName": "Reaction",
         "characteristics": [
@@ -142269,6 +142403,8 @@
         "name": "Shieldwall!",
         "id": "e70e-0849-1ca6-81d6",
         "hidden": false,
+        "page": "316",
+        "publicationId": "4e8d-9c4c-93a6-aea2",
         "typeId": "c14c-ecfd-ea65-58c9",
         "typeName": "Reaction",
         "characteristics": [
@@ -142303,6 +142439,8 @@
         "name": "Smokescreen",
         "id": "999b-689a-4ee7-8901",
         "hidden": false,
+        "page": "317",
+        "publicationId": "b905-0414-1057-bb34",
         "typeId": "c14c-ecfd-ea65-58c9",
         "typeName": "Reaction",
         "characteristics": [
@@ -142720,7 +142858,9 @@
             "name": "Rewards of Treachery",
             "id": "faf0-ba93-2013-3f34",
             "description": "Add one additional Battlefield Role Slot to the Detachment that includes the Unit selected to fill a Prime Force Organisation Slot with this Prime Advantage. This Slot may be of any Battlefield Role other than High Command, Command, Warlord or Lord of War (note that a Detachment may gain more than one additional Force Organisation slot if this option is selected for multiple Units in the same Detachment).\n\nEach Unit selected to fill such a Slot must:\n• Be from the Legiones Astartes Army List.\n• Not have the Alpha Legion Faction Trait on their Unit Profile.\n• Not include any Models that have the Unique Sub-Type.\n\nAll Models in any of these Units have their Faction Trait replaced with 'Alpha Legion'.",
-            "hidden": false
+            "hidden": false,
+            "page": "293",
+            "publicationId": "b905-0414-1057-bb34"
           }
         ]
       },
@@ -142771,7 +142911,9 @@
             "name": "Clade Operative",
             "id": "be0c-7465-c500-8e2e",
             "description": "Add three additional Support Force Organisation Slots to the Detachment that includes the Prime Slot with this Prime Advantage. These Force Organisation Slots may only be filled by Units selected from the Divisio Assassinorum Army List. This Prime Advantage may only be selected for a single Force Organisation Slot in an Army’s Primary Detachment.",
-            "hidden": false
+            "hidden": false,
+            "page": "67",
+            "publicationId": "da4e-9dbd-5ed9-a0e5"
           }
         ]
       },
@@ -142805,7 +142947,9 @@
             "name": "Lord of Automata",
             "id": "8e20-4195-d824-af90",
             "description": "**This Special Rule allows an Iron Father to be accompanied by a Unit of Battle-automata.**\n\nWhen a Model with this Special Rule is included in a Detachment, one additional Force Organisation Slot is added to that Detachment. This Slot can only be filled with one Castellax Battle Maniple or Castellax Destructor Maniple Unit selected from Liber Mechanicum. When such a Unit is included in this way, its Cybernetica Trait is replaced with 'Bonded Automata', and this Unit can be included even though it does not have the same Faction Trait as the other Units in that Detachment. In addition, a Model with this Special Rule may join a Friendly Unit that includes Models with the Automata Type. If a Model with bthis Special Rule joins a Unit with the Automata Type, the Leadership and Cool Characteristics or Models in that unit are not reduced.",
-            "hidden": false
+            "hidden": false,
+            "page": "235",
+            "publicationId": "b905-0414-1057-bb34"
           }
         ]
       },
@@ -142832,7 +142976,9 @@
             "name": "Cult Operative",
             "id": "9fe3-11a3-64da-a83e",
             "description": "Add one additional Support Force Organisation Slot to the Detachment that includes the Prime Slot with this Prime Advantage. This Force Organisation Slot may only be filled by a Unit selected from the Cults Abominatio Army List. This Prime Advantage may only be selected for a single Force Organisation Slot in an Army’s Primary Detachment.",
-            "hidden": false
+            "hidden": false,
+            "page": "205",
+            "publicationId": "5469-14da-d0a1-6092"
           }
         ]
       },
@@ -142884,7 +143030,9 @@
             "name": "Logisticae",
             "id": "aa55-7ce2-3344-0d79",
             "description": "Add one additional Transport or Heavy Transport Battlefield Role Slot to the Detachment that includes the Prime Force Organisation Slot with this Prime Advantage. Modify the Transport Capacity of a Unit that is selected to fill that slot by +2.",
-            "hidden": false
+            "hidden": false,
+            "page": "245",
+            "publicationId": "b905-0414-1057-bb34"
           }
         ],
         "selectionEntryGroups": [
@@ -143029,7 +143177,9 @@
             "name": "Paragon of Malevolence Prime Advantage",
             "id": "a60b-971a-c97d-5d5f",
             "description": "Add one additional Force Organisation Slot to the Detachment that includes the Prime Slot, this Slot may be of any Battlefield Role other than High Command, Command, Warlord or Lord of War and can only be filled by a Unit selected from the Machina Malefica section of the Mechanicum Taghmata Army List. This Advantage may only be selected once per Detachment.\n\nNote that The Paragon of Malevolence Prime Advantage may be selected if the Unit chosen to fill the Prime Slot has the Unique Sub-Type, in the same manner as the Logistical Benefit Prime Advantage. However, the Paragon of Malevolence Prime Advantage can only be selected once per Detachment and cannot be selected if the Logistical Benefit Prime Advantage is also selected for that Detachment.",
-            "hidden": false
+            "hidden": false,
+            "page": "6",
+            "publicationId": "d1b4-f252-0bf3-2163"
           }
         ]
       },
@@ -143133,6 +143283,8 @@
             "name": "Take Cover",
             "id": "b8f5-5dcd-ee1b-5017",
             "hidden": false,
+            "page": "17",
+            "publicationId": "c731-1e58-7a7f-930c",
             "typeId": "c14c-ecfd-ea65-58c9",
             "typeName": "Reaction",
             "characteristics": [
@@ -143167,6 +143319,8 @@
             "name": "Bypass Cogitator",
             "id": "1d42-22da-4e5f-9879",
             "hidden": false,
+            "page": "17",
+            "publicationId": "c731-1e58-7a7f-930c",
             "typeId": "c14c-ecfd-ea65-58c9",
             "typeName": "Reaction",
             "characteristics": [
@@ -143228,31 +143382,41 @@
             "name": "Barrage Weapons in Zone Mortalis",
             "id": "9029-fd5b-9c4d-aa00",
             "description": "\"Weapons with the Barrage (X) Special Rule may not make attacks without Line of Sight\"\n\n\nWeapons with the Barrage (X) Special Rule cannot be used to make Shooting Attacks targeting Units to which they do not have Line of Sight, but may make Shooting Attacks as normal targeting Units to which they do have Line of Sight.",
-            "hidden": false
+            "hidden": false,
+            "page": "10",
+            "publicationId": "c731-1e58-7a7f-930c"
           },
           {
             "name": "Firestorm & Shrapnel",
             "id": "4eaf-bd35-f9d0-b10b",
             "description": "\"The Scatter distance of Blasts is limited by Walls and Doorways.\"\n\n\nBlast Markers cannot scatter through Wall Terrain or Doorways in the Closed State. If a Scatter roll takes a Blast Marker's centre point into contact with a Wall or Door in a Closed State, the Blast Marker scatters only as far as the point where its centre contacts the edge of the Wall or Doorway in the Closed State. Resolve the Weapon's effect from that spot.\n\n\nIf a line cannot be drawn between any point of the Base of a Model hit by a Blast Marker or Template and the centre of the Blast Marker (or any point of the Base of the Model making the attack in the case of a Weapon that has the Template Special Rule) that does not pass through a Wall or Doorway in the Closed State, then that Model is not hit by the attack.",
-            "hidden": false
+            "hidden": false,
+            "page": "10",
+            "publicationId": "c731-1e58-7a7f-930c"
           },
           {
             "name": "No Fly Zone",
             "id": "114f-c1d9-6ff5-dcdb",
             "description": "\"Flyers cannot be used in Zone Mortalis Battles.\"\n\n\nModels with the Flyer Sub-Type may not be used in Zone Mortalis Missions. If either Player has included a Model with the Flyer Sub-Type in their Army Roster, the Model may not be Deployed onto the Battlefield at any point during the Battle, but is not counted as having been Removed as a Casualty or otherwise destroyed for the purpose of resolving the Mission.",
-            "hidden": false
+            "hidden": false,
+            "page": "10",
+            "publicationId": "c731-1e58-7a7f-930c"
           },
           {
             "name": "Blind Panic",
             "id": "f06f-7f64-034b-45a9",
             "description": "\"Routed Units can cause other friendly Pinned, Stunned or Suppressed Units to become Routed when moving past them.\"\n\n\nIf any Model from a Unit that is Falling Back ends its move or passes within 2\" of any Models from other friendly Units that are under the effect of a Tactical Status that is not the Routed Status, then a Leadership Check must be made for each of those Units in the following Morale Sub-Phase. If the Check made for any of those Units is failed, all Models in that Unit gain the Routed Status.",
-            "hidden": false
+            "hidden": false,
+            "page": "11",
+            "publicationId": "c731-1e58-7a7f-930c"
           },
           {
             "name": "Confined Space (X)",
             "id": "54a7-8aad-d346-0386",
             "description": "\"Confined Spaces are Impassable to Models with the Bulky (X) Special Rule.\"\n\n\nSpecific rooms, corridors or sections of the Zone Mortalis Battlefield are defined as having different versions of the Confined Space (X) Special Rule, according to the Mission being used. Players should take note of how the Confined Space (X) Special Rule is applied in the Mission they intend to play when selecting their Army.\n\n\nEach area defined as having the Confined Space (X) Special Rule (sometimes referred to as \"Confined Spaces\") is counted as Impassable Terrain for all Models with the Vehicle Type that have a Base Hull Points Characteristic of 3 or greater or Models with a variant of the Bulky (X) Special Rule that is equal to or greater than the variant of the Confined Space (X) Special Rule. For example, an area defined as having Confined Space (4) is Impassable Terrain for all Models with Bulky (4) and greater.\n\n\nNote that Models with the Antigrav Sub-Type that have the Bulky (X) Special Rule may not be moved over or through a Confined Space that counts as Impassable Terrain for that Model.\n\n\nConfined Spaces otherwise count as Open Terrain and as such do not provide a Cover Save, unless other Area Terrain is also defined in the same area.",
             "hidden": false,
+            "page": "11",
+            "publicationId": "c731-1e58-7a7f-930c",
             "alias": [
               "Confined Space"
             ]
@@ -143261,25 +143425,33 @@
             "name": "Doorway (X)",
             "id": "e88e-daf4-7163-3f05",
             "description": "\"Doorways may slow the movement of Models if those Models have the Bulky (X) Special Rule.\"\n\n\nNo Model may make a Set-up Move or Charge Move through an area of Doorway Terrain (sometimes referred to as a 'Doorway') if the Model has a variant of the Bulky (X) Special Rule, of which the value of X is greater than the value of X in the Doorway (X) Special Rule assigned to that Doorway. Otherwise, a Doorway does not reduce the distance of Set-up Moves or Charge Moves. Each Doorway counts as Impassable Terrain to Models with the Vehicle Type, regardless of the Doorway's State.\n\n\nAdditionally, if a Unit starts a Move outside any area of Doorway Terrain, but includes any Models with the Bulky (X) Special Rule that could potentially enter an area of Doorway Terrain, the Player must declare if they want their Unit to cross through any Area of Doorway Terrain as part of their Move.\n\n\nIf the Controlling Player chooses not to cross any area of Doorway Terrain the Unit moves as normal, but no Models in the Unit may cross any area of Doorway Terrain. If the Controlling Player chooses for any Model with the Bulky (X) Special Rule in the Unit to cross any area of Doorway Terrain, then the Model with the Bulky (X) Special Rule's Movement Characteristic is reduced by the amount by which its variant of the Bulky (X) Special Rule exceeds that variant of the Doorway (X) Special Rule, for the duration of that Movement Phase. For example, a Model with the Bulky (6) Special Rule that is moved through a Doorway with the Doorway (4) Special Rule, would have its Movement Characteristic reduced by 2\".\n\n\nIf the application of this modifier would leave the Unit unable to reach an area of Doorway Terrain it is still applied, even if the Controlling Player alters the Unit's movement and no longer intends for it to cross the Doorway.\n\n\nModels with the Bulky (X) variant may move normally through a Doorway if the value of Bulky (X) is equal to or less than the value of the Doorway (X) Special Rule assigned to the Doorway they intend to Move through.\n\n\nIf the variant of the Bulky (X) Special Rule that a Model has is greater than double the number that is X in the variant of the Doorway (X) Special Rule, that item of Terrain counts as Impassable Terrain to that Model.\n\n\n**STATE**\nA Doorway can either be Closed or Open. Unless stated otherwise in the Mission Rules, all Doorways begin the Battle in the Closed State.\n\n\n**Open**: Doorways in the Open State do not block Line of Sight and Models may Move through the Doorway in accordance with the Doorway (X) Special Rule.\n**Closed**: A Doorway in the Closed State is Impassable Terrain. Models cannot Move or draw Line of Sight through a Doorway in the Closed State.\n\n\n**OPERATING DOORWAYS**\nDuring the Movement Phase, the Controlling Player of a Unit that has started or ended a Move with at least one Model in Base Contact with a Doorway may attempt to change its State, either opening a Closed Doorway or closing an Open Doorway, by making an Intelligence Check using the Characteristics of any single Model that is within 2\" of the Doorway. If the Intelligence Check is successful, the State of the Doorway is immediately changed. If the Intelligence Check is unsuccessful, the State remains unchanged. No more than one Check per Unit may be made for each Doorway during each Player Turn.\n\n\n**CRUSHED**\nIf any Model is on a piece of Doorway Terrain when it is changed from the Open State to the Closed State, or this results in one or more Models from any Unit being no longer positioned in Unit Coherency, the Unit the Model is part of, or the Unit that is no longer in Unit Coherency, suffers an immediate Hit, with a Strength of 8, an AP of - and a Damage Characteristic of 2. The Doorway Terrain then counts as Open Terrain for the remainder of the Battle and the Doorway Terrain Piece must be removed from the Battlefield if possible.",
-            "hidden": false
+            "hidden": false,
+            "page": "12",
+            "publicationId": "c731-1e58-7a7f-930c"
           },
           {
             "name": "Abyssal Darkness",
             "id": "1a3c-0625-b424-dc04",
             "description": "If this Zone Mortalis Mission Special Rule is in effect, no Line of Sight may be drawn through more than 6\" of an area (or areas) defined as having the Abyssal Darkness Special Rule.",
-            "hidden": false
+            "hidden": false,
+            "page": "28",
+            "publicationId": "c731-1e58-7a7f-930c"
           },
           {
             "name": "Breach Action",
             "id": "5b43-1d79-fb24-4745",
             "description": "During the Reserves Sub-Phase of their first Player Turn, each Player may change the State of D3 Doorways that are within their Deployment Zone from Closed to Open. Doorways that have their State changed in this manner remain open for the duration of the Battle, and their State may not be changed for any reason.",
-            "hidden": false
+            "hidden": false,
+            "page": "28",
+            "publicationId": "c731-1e58-7a7f-930c"
           },
           {
             "name": "Cogitator Terminal",
             "id": "9f38-8b99-c1db-5fb5",
             "description": "Any Model that ends its Movement in Base Contact with a Cogitator Terminal may attempt to manipulate it by taking an Interface Test before another Unit is selected to Move, or before the Reactive Player resolves any Reaction that may be triggered by that Movement.\n\n\nTo take an Interface Test, roll 2D6 and subtract the result from the current value of the Model's Intelligence Characteristic before consulting the following table to determine the effect.\n\n\n-2 or less - Malicious Input Detected! - This Interface Test is failed. The Model for which the Interface Check was made suffers three Hits with a Strength of 4, an AP of -, and a Damage of 1. No further Interface Tests may be made at this Cogitator Terminal for the remainder of the Battle.\n-1 - Failed Interface. - This Interface Test is failed. All Doorways on the Battlefield are immediately set to the Closed State and any further Interface Tests taken at this Cogitator Terminal are modified by an additional -2.\n0 - Interfacing... - This Interface Test is failed. There is no effect of this Interface Test, but any further Interface Tests taken at this Cogitator Terminal are modified by an additional -2.\n1 - Access Granted. - This Interface Test is successful. The Controlling Player may select one Doorway that is Closed and change its State to Open.\n2 - Welcome, Adept. - This Interface Test is successful. The Controlling Player may select one Doorway and change its State to any State, and may select one Section of the Battlefield  to gain the Abyssal Darkness Special Rule (or lose that Special Rule if the Section already has it).\n3+ - Debug Protocols Online. - This Interface Test is successful. The Controlling Player may select up to 3 Doorways and change their State to any State, and up to 3 Sections of the Battlefield to gain the Abyssal Darkness Special Rule (or lose that Special Rule if that Section already has it). Additionally, all Interface Tests made by the Controlling Player are modified by +1 until the Player makes a failed Interface Test, and all Interface Tests made by the Opposing Player are modified by -2 until that Player makes a successful Interface Test.",
-            "hidden": false
+            "hidden": false,
+            "page": "29",
+            "publicationId": "c731-1e58-7a7f-930c"
           }
         ]
       },
@@ -143312,37 +143484,49 @@
             "name": "The Ceiling",
             "id": "1d76-9672-b07d-ffd4",
             "description": "All of Zone Mortalis Missions detailed within this Journal Tactica assume that there is a ceiling over the Battlefield. This affects the Rules by preventing the use of indirect fire weapons and aircraft but also in conjunction with the Rules for Walls, divides the Battlefield into discrete areas. It is usually impractical to represent the ceiling with Terrain, but it is good practice for both Players to confirm prior to selecting Armies for, and playing any of the Zone Mortalis Missions, that they understand how the ceiling impacts gameplay.",
-            "hidden": false
+            "hidden": false,
+            "page": "4",
+            "publicationId": "c731-1e58-7a7f-930c"
           },
           {
             "name": "Corridors and Chambers",
             "id": "0b5c-58e9-973e-16b2",
             "description": "\"Players must make Hazard Checks if Models are Moved over 9\" through Corridors & Chambers.\"\n\n\nCorridors &  Chambers are Open Terrain, as defined on page 235 of the Warhammer: The Horus Heresy - Age of Darkness Rulebook. However, if any Model is moved a distance greater than 9\" during any Phase, not including the total distance of a combined Set-up Move and Charge, the Controlling Player of that Model must take a Hazard Test for that Model. To take a Hazard Test, the Controlling Player must roll a Dice. On a result of 1, that Model is immediately Removed as a Casualty. Unless otherwise stated in the Mission Rules, which may designate specific areas of the Battlefield as having variants of the Confined Space (X) Special Rule, all Corridors & Chambers have the Confined Space (10) Special Rule.\n\n\nNote that Area Terrain has the same variant of the Confined Space (X) Special Rule as the area of the Zone Mortalis Battlefield that it is placed in. Any Dangerous Terrain Tests that the Controlling Player of any Models is required to make are made in addition to any Hazard Tests that they are required to make.",
-            "hidden": false
+            "hidden": false,
+            "page": "5",
+            "publicationId": "c731-1e58-7a7f-930c"
           },
           {
             "name": "Walls",
             "id": "1d7c-3958-6d65-6599",
             "description": "\"Walls block Line of Sight and cannot be moved through or over.\"\n\n\nWalls are Impassable Terrain to all Models and no Line of Movement or Line of Sight can be drawn through or over them, including for Models with the Antigrav Sub-Type. Note, Terrain representing broken or incomplete walls or barriers may instead be designated as Barricades.",
-            "hidden": false
+            "hidden": false,
+            "page": "5",
+            "publicationId": "c731-1e58-7a7f-930c"
           },
           {
             "name": "Ladders Stairways and Hatches",
             "id": "8c0a-e47c-a576-094d",
             "description": "\"These Terrain pieces provide access for Models to move between different levels.\"\n\n\nIn a Zone Mortalis Battle, Models may only move vertically when in Base Contact with a piece of Terrain designated as Ladder, Stairways & Hatches, Models use the Rules for vertical movement on page 234 of the Warhammer: The Horus Heresy - Age of Darkness Rulebook.",
-            "hidden": false
+            "hidden": false,
+            "page": "6",
+            "publicationId": "c731-1e58-7a7f-930c"
           },
           {
             "name": "Barricades",
             "id": "db6d-c9a8-f138-7579",
             "description": "\"Models behind a Barricade gain a 5+ Cover Save from Shooting Attacks.\"\n\n\nAny Model that is part of a Unit that is the Target of a Shooting Attack gains a 5+ Cover Save if all of the following conditions are met:\n\n\n- The Line of Sight from every Model that is making a Shooting Attack in a set Fire Group, to all Models in the Target Unit, passes through a Barricade.\n- The generated Fire Pool does not contain any Weapons with the Barrage (X) Special Rule.\n- Any Models from the Target Unit are closer to at least one Barricade than Models from the Unit making the Shooting Attack.\n\n\nModels can move through Barricades, and if they do move through such a Barricade, they must reduce the maximum distance that can be moved in that Move by 2\" as if it was Difficult Terrain. Barricades do not block Line of Sight drawn through them.",
-            "hidden": false
+            "hidden": false,
+            "page": "6",
+            "publicationId": "c731-1e58-7a7f-930c"
           },
           {
             "name": "Doorways",
             "id": "2056-c856-fa48-29ad",
             "description": "\"Doorways are bulkheads or openings in Walls, and may be opened and closed during the Battle.\"\n\n\nDoorways may be designated in gaps between Walls that are between 2\" and 4\" in width. Doorways have the Fortification Type so may be targeted by Shooting Attacks and attacked in Combat, and have an Armour Value of 12 on all facings and 3 Hull Points.\n\n\n**Attacking Doorways**\nWhen determining if a Doorway can be targeted by a Shooting Attack, Charged and fought in Combat, or affected by a Special Rule, treat the Doorway as a Vehicle unless it is specifically stated otherwise. When attacking a Doorway, make Hit Tests and Armour Penetration Tests as if it were a Stationary Vehicle. In Combat, Doorways are hit automatically and treated as having a Movement Characteristic of 0 and can be attacked with Weapons that have the Detonation Special Rule. If a Doorway suffers a Glancing Hit then it suffers 1 point of Damage regardless of the Damage Characteristic of the Hit. If a Doorway suffers a Penetrating Hit, then that Doorway suffers Damage equal to the Damage Characteristic of the Hit. When a Doorway has its Hull Points Characteristic reduced to 0, its State is immediately changed to Open and cannot be changed again for the remainder of the Battle.\n\n\n**Doorways and Combat**\nA Doorway can be the target if a Charge and can be Engaged and attacked during the Assault Phase. However, a Doorway may never make attacks of any kind during the Assault Phase and cannot lock an enemy Unit in Combat. In the Resolution Sub-Phase of the Assault Phase, if one side of the Combat is always the winner, regardless of how many Combat Resolution Points are scored. However, a Doorway never takes Panic Checks and has no Aftermath option selected for it - any Units on the opposing side have Aftermath options selected as normal. If a side in a Combat has both Doorways and Models with other Types then the winner of the Combat is determined normally - but any Doorways cannot have Aftermath options chosen for them. Additional Rules for operating Doorways are detailed in the Doorways (X) Special Rule.",
-            "hidden": false
+            "hidden": false,
+            "page": "7",
+            "publicationId": "c731-1e58-7a7f-930c"
           }
         ]
       }
@@ -143811,7 +143995,9 @@
                 "name": "Combat Veterans",
                 "id": "0e33-ff98-7868-268c",
                 "description": "All Models in the Unit selected to fill the Prime Slot gain a bonus of +1 to their Leadership, Cool, Intelligence and Willpower Characteristics to a maximum of 10 (this includes only Models selected as part of the Unit, not Models that later join the Unit either before or during Battle).",
-                "hidden": false
+                "hidden": false,
+                "page": "283",
+                "publicationId": "7d63-5df4-c656-52de"
               }
             ]
           },
@@ -143896,7 +144082,9 @@
                 "name": "Special Assignment",
                 "id": "e08d-ad7a-0fc3-10d3",
                 "description": "This Prime Advantage may only be selected for a Command Slot. A Command Slot for which this Prime Advantage is selected may be filled by a High Command Unit, but remains a Command Slot. Moreover, no additional Detachment of any kind may be selected due to this Slot regardless of their Battlefield Role or any Special Rule that the Unit selected to fill the Slot may have.",
-                "hidden": false
+                "hidden": false,
+                "page": "283",
+                "publicationId": "7d63-5df4-c656-52de"
               }
             ]
           },
@@ -143989,7 +144177,9 @@
                 "name": "Master Sergeant",
                 "id": "60d2-8f14-14b0-e595",
                 "description": "One Model in the Unit selected to fill the Prime Slot that has the Sergeant Sub-Type gains +1 to its Attacks, Weapon Skill and Leadership Characteristics and the Champion Sub-Type (if it already has the Champion Sub-Type it instead increases its Leadership by an additional +1). This advantage may only be selected once per Detachment.",
-                "hidden": false
+                "hidden": false,
+                "page": "283",
+                "publicationId": "7d63-5df4-c656-52de"
               }
             ]
           },
@@ -144168,7 +144358,9 @@
                 "name": "Paragon of Battle",
                 "id": "7206-9470-836d-e518",
                 "description": "One Model in the Unit selected to fill the Prime Slot that has the Command Sub-Type gains a bonus of +1 to its Attacks, Weapon Skill and Ballistic Skill Characteristics.",
-                "hidden": false
+                "hidden": false,
+                "page": "283",
+                "publicationId": "7d63-5df4-c656-52de"
               }
             ]
           },
@@ -144370,7 +144562,9 @@
                 "name": "Logistical Benefit",
                 "id": "9963-e24a-3c5e-511d",
                 "description": "Add one additional Force Organisation Slot to the Detachment that includes the Prime Slot, this Slot may be any Battlefield Role other than High Command, Command, Warlord or Lord of War. This Advantage may only be selected once per Detachment.",
-                "hidden": false
+                "hidden": false,
+                "page": "283",
+                "publicationId": "7d63-5df4-c656-52de"
               }
             ],
             "selectionEntryGroups": [
@@ -145143,7 +145337,9 @@
                 "name": "Teleport Transponders",
                 "id": "fd18-51d5-ea6d-886d",
                 "description": "All Models in the Unit selected to fill the Prime Slot gain the Deep Strike Special Rule.",
-                "hidden": false
+                "hidden": false,
+                "page": "15",
+                "publicationId": "c731-1e58-7a7f-930c"
               }
             ]
           }
@@ -145861,7 +146057,9 @@
                 "name": "Hardened Systems",
                 "id": "3570-cf92-6096-ad5c",
                 "description": "A Model with this Prime Trait may have Repair Tests made for it in the Effects Sub-Phase of both the Controlling Player's Start Phase and End Phase.",
-                "hidden": false
+                "hidden": false,
+                "page": "35",
+                "publicationId": "0eca-ceab-6bad-9248"
               }
             ]
           },
@@ -145876,7 +146074,9 @@
                 "name": "Suspensor Web Stabilisers",
                 "id": "161a-d3ad-449b-a3e0",
                 "description": "A Model with this Prime Trait is always counted as Stationary for the purposes of claiming the benefits of the Heavy (X) Special Rule, regardless of whether it has moved in a given Battle Turn.",
-                "hidden": false
+                "hidden": false,
+                "page": "35",
+                "publicationId": "0eca-ceab-6bad-9248"
               }
             ]
           }
