@@ -52017,16 +52017,6 @@
             "import": true,
             "targetId": "ed94-1b43-5996-5077",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "d029-5443-1d68-5d4b",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "sortIndex": 1
           },
           {
@@ -52036,16 +52026,6 @@
             "import": true,
             "targetId": "19c4-8101-2f04-5559",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "dfd3-3b75-a0cd-58f4",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52062,16 +52042,6 @@
             "import": true,
             "targetId": "2a88-f711-428e-5cc7",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "f3b4-15c4-72a3-52ea",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "sortIndex": 3
           },
           {
@@ -52081,16 +52051,6 @@
             "import": true,
             "targetId": "78f4-4967-2896-c3a5",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "178f-2cae-0633-5be0",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "sortIndex": 4
           },
           {
@@ -52100,16 +52060,6 @@
             "import": true,
             "targetId": "88b2-1d81-a474-51dd",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "d70d-d09e-6039-58f7",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52126,16 +52076,6 @@
             "import": true,
             "targetId": "59a9-57c1-fff9-ca75",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "8bb6-3ea6-7579-5d42",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52152,16 +52092,6 @@
             "import": true,
             "targetId": "4861-b77a-620c-f0d6",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "dbc9-fddf-7793-5279",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52178,16 +52108,6 @@
             "import": true,
             "targetId": "a8c2-e26e-cb90-57c8",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "e20c-329b-f671-5c89",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52213,16 +52133,6 @@
             "import": true,
             "targetId": "1ded-e396-b7b0-5447",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "626d-100f-d8a0-5760",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52239,16 +52149,6 @@
             "import": true,
             "targetId": "5774-e6bb-46ce-50c2",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "6323-ea85-6054-517f",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52265,16 +52165,6 @@
             "import": true,
             "targetId": "a196-7582-d14c-5e16",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "073f-fa92-bf7d-50f8",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52300,16 +52190,6 @@
             "import": true,
             "targetId": "f9b7-7961-f351-57f0",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "285b-fa8a-9477-54ec",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52326,16 +52206,6 @@
             "import": true,
             "targetId": "824a-b91e-a16f-54a5",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "ec0f-3561-9717-5122",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52352,16 +52222,6 @@
             "import": true,
             "targetId": "6b85-acd4-1787-5abf",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "9a0f-a557-1454-5910",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52378,16 +52238,6 @@
             "import": true,
             "targetId": "a8c2-e26e-cb90-57c8",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "d510-8502-2a23-5100",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52404,16 +52254,6 @@
             "import": true,
             "targetId": "1b3e-f436-4084-5515",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "32bb-75ba-15b2-53cf",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52439,16 +52279,6 @@
             "import": true,
             "targetId": "2a88-f711-428e-5cc7",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "9cdc-e588-542d-5e05",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "sortIndex": 1
           },
           {
@@ -52458,16 +52288,6 @@
             "import": true,
             "targetId": "78f4-4967-2896-c3a5",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "8cb3-22bb-5d13-5bac",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "sortIndex": 2
           },
           {
@@ -52477,16 +52297,6 @@
             "import": true,
             "targetId": "88b2-1d81-a474-51dd",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "fcd9-af8d-b020-5531",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52503,16 +52313,6 @@
             "import": true,
             "targetId": "7c31-910f-f4b7-562b",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "6acf-e3e3-cb2b-5f7a",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52538,16 +52338,6 @@
             "import": true,
             "targetId": "c009-06de-b3a7-5d0c",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "36f0-9f83-bc09-5ff9",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52564,16 +52354,6 @@
             "import": true,
             "targetId": "bdc4-8c9b-10e5-5d7e",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "6ad0-b697-d39f-581c",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52590,16 +52370,6 @@
             "import": true,
             "targetId": "6b85-acd4-1787-5abf",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "8073-4e52-ca64-5838",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52625,16 +52395,6 @@
             "import": true,
             "targetId": "c009-06de-b3a7-5d0c",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "72c4-5ebd-5585-50a8",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52651,16 +52411,6 @@
             "import": true,
             "targetId": "bdc4-8c9b-10e5-5d7e",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "e0e5-2897-c386-51af",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52677,16 +52427,6 @@
             "import": true,
             "targetId": "0910-bce8-b93f-5a2d",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "d045-df0b-1c31-5ad8",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52703,16 +52443,6 @@
             "import": true,
             "targetId": "824a-b91e-a16f-54a5",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "d160-ce14-6a64-5a26",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52729,16 +52459,6 @@
             "import": true,
             "targetId": "c2b6-66d3-bcf6-5d2e",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "c533-dc8b-aa7c-5402",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52764,16 +52484,6 @@
             "import": true,
             "targetId": "d4bf-fe9a-116c-59ca",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "ced4-06e9-22f0-54c0",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52790,16 +52500,6 @@
             "import": true,
             "targetId": "32dc-742a-473e-573f",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "4adc-26fd-af63-5300",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52816,16 +52516,6 @@
             "import": true,
             "targetId": "31df-a38c-77f5-5869",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "c2d9-2056-3ca1-5b5a",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52851,16 +52541,6 @@
             "import": true,
             "targetId": "c009-06de-b3a7-5d0c",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "ba84-0b0d-3b16-53c6",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52884,16 +52564,6 @@
             "import": true,
             "targetId": "bdc4-8c9b-10e5-5d7e",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "683a-f595-c5f7-5d23",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -52961,16 +52631,6 @@
                 ]
               }
             ],
-            "constraints": [
-              {
-                "id": "4834-cd86-8f59-55b7",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "sortIndex": 1
           },
           {
@@ -53012,16 +52672,6 @@
                     "value": 2
                   }
                 ]
-              }
-            ],
-            "constraints": [
-              {
-                "id": "8eab-1e2f-fd0c-557c",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
               }
             ],
             "sortIndex": 2
@@ -53067,16 +52717,6 @@
                 ]
               }
             ],
-            "constraints": [
-              {
-                "id": "e7f9-a4b9-bb93-5a7c",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "sortIndex": 3
           }
         ]
@@ -53095,16 +52735,6 @@
             "import": true,
             "targetId": "c009-06de-b3a7-5d0c",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "2a25-659d-7128-5637",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "modifiers": [
               {
                 "field": "name",
@@ -53121,16 +52751,6 @@
             "import": true,
             "targetId": "bdc4-8c9b-10e5-5d7e",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "e135-9fd9-40d4-5118",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "modifiers": [
               {
                 "field": "name",
@@ -53147,16 +52767,6 @@
             "import": true,
             "targetId": "c2b6-66d3-bcf6-5d2e",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "cc66-0b09-5cd1-5c41",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "modifiers": [
               {
                 "field": "name",
@@ -53173,16 +52783,6 @@
             "import": true,
             "targetId": "824a-b91e-a16f-54a5",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "a789-75e6-2530-52c2",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -53206,16 +52806,6 @@
             "import": true,
             "targetId": "0144-7b7c-37a3-5d9e",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "52de-1617-7e5c-500c",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
@@ -53239,16 +52829,6 @@
             "import": true,
             "targetId": "31df-a38c-77f5-5869",
             "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "a86c-d55d-7c1c-59a9",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
             "costs": [
               {
                 "name": "Point(s)",
