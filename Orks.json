@@ -6,7 +6,7 @@
     "gameSystemId": "sys-9fe4-1dc3-b7c2-73cf",
     "gameSystemRevision": 56,
     "library": false,
-    "revision": 1,
+    "revision": 2,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "authorName": "Fan list: Always Strikes First - Xenos Forces of the Age of Darkness: Orks",
@@ -3963,16 +3963,6 @@
                     "import": true,
                     "targetId": "0144-7b7c-37a3-5d9e",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "4c5a-9fda-c895-5701",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -3983,16 +3973,6 @@
                     "import": true,
                     "targetId": "824a-b91e-a16f-54a5",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "eb91-5df4-3dad-5a61",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 2
                   }
                 ],
@@ -4864,16 +4844,6 @@
                     "import": true,
                     "targetId": "ed94-1b43-5996-5077",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "f87d-1b9f-2d22-573e",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -4884,16 +4854,6 @@
                     "import": true,
                     "targetId": "97ab-4ec7-9151-51db",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "510e-0c0e-f69c-5d92",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -4957,16 +4917,6 @@
                     "import": true,
                     "targetId": "2a88-f711-428e-5cc7",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "4a00-6e9e-4012-5564",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -5014,16 +4964,6 @@
                     "import": true,
                     "targetId": "48a4-7fe8-b50d-5f82",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "13a4-fdea-9c23-5221",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -5646,16 +5586,6 @@
                     "import": true,
                     "targetId": "ed94-1b43-5996-5077",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "2e31-db34-45b9-58fd",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -5666,16 +5596,6 @@
                     "import": true,
                     "targetId": "97ab-4ec7-9151-51db",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "2a30-3199-f846-51f8",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -5739,16 +5659,6 @@
                     "import": true,
                     "targetId": "2a88-f711-428e-5cc7",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "db74-8df8-b59f-5c22",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -5796,16 +5706,6 @@
                     "import": true,
                     "targetId": "48a4-7fe8-b50d-5f82",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "7976-72bf-2375-5c62",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -6293,16 +6193,6 @@
                     "import": true,
                     "targetId": "1ded-e396-b7b0-5447",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "7553-7119-01c4-52f7",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -6313,16 +6203,6 @@
                     "import": true,
                     "targetId": "97ab-4ec7-9151-51db",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "a398-8a31-ffa6-5b96",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -6339,16 +6219,6 @@
                     "import": true,
                     "targetId": "5774-e6bb-46ce-50c2",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "d63e-4183-625c-5796",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -6365,16 +6235,6 @@
                     "import": true,
                     "targetId": "a196-7582-d14c-5e16",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "3862-ee56-a681-5103",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -6418,16 +6278,6 @@
                     "import": true,
                     "targetId": "a8c2-e26e-cb90-57c8",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "8f71-5a72-135d-58ec",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -6438,16 +6288,6 @@
                     "import": true,
                     "targetId": "88b2-1d81-a474-51dd",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "3192-b0df-d5b9-5e17",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 2
                   }
                 ],
@@ -7336,16 +7176,6 @@
                     "import": true,
                     "targetId": "ac88-bc64-ee3a-5232",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "8b0c-ce6d-0f8c-5bbb",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -7362,16 +7192,6 @@
                     "import": true,
                     "targetId": "1e1a-599f-3578-5906",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "5135-64d6-ef81-5c77",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -7394,16 +7214,6 @@
                         "name": "Point(s)",
                         "typeId": "9893-c379-920b-8982",
                         "value": 0
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "id": "beec-2821-20b0-5274",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
                       }
                     ],
                     "sortIndex": 1,
@@ -7443,16 +7253,6 @@
                     "import": true,
                     "targetId": "df51-7d9d-bd22-56d9",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "98d8-e5b8-db1d-50ee",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
                     "sortIndex": 1
                   },
                   {
@@ -7462,16 +7262,6 @@
                     "import": true,
                     "targetId": "66ab-f7d5-fd91-5869",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "f0b8-9ad7-438a-525e",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -7488,16 +7278,6 @@
                     "import": true,
                     "targetId": "acc5-baea-f464-59e0",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "fb8d-ae2b-5169-549e",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -7514,16 +7294,6 @@
                     "import": true,
                     "targetId": "ae76-e96d-a8f9-51a9",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "a0e4-1a79-b256-5f15",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -8112,16 +7882,6 @@
                     "import": true,
                     "targetId": "ed94-1b43-5996-5077",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "1993-7848-0867-5821",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -8179,16 +7939,6 @@
                     "import": true,
                     "targetId": "2a88-f711-428e-5cc7",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "c68c-445b-79da-5f9a",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -8236,16 +7986,6 @@
                     "import": true,
                     "targetId": "4816-3876-ccf2-5aa8",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "777d-d56a-89fe-5abd",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -8280,16 +8020,6 @@
                     "import": true,
                     "targetId": "48a4-7fe8-b50d-5f82",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "5703-cf5b-ce75-54f8",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -8938,16 +8668,6 @@
                     "import": true,
                     "targetId": "ed94-1b43-5996-5077",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "7d3c-f7dc-0fb8-5cb3",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -9005,16 +8725,6 @@
                     "import": true,
                     "targetId": "2a88-f711-428e-5cc7",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "343a-d959-3641-562a",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -9062,16 +8772,6 @@
                     "import": true,
                     "targetId": "4816-3876-ccf2-5aa8",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "58ca-2092-db16-5f4a",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -9106,16 +8806,6 @@
                     "import": true,
                     "targetId": "48a4-7fe8-b50d-5f82",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "99c5-3dac-bf1d-56a1",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -9664,16 +9354,6 @@
                     "import": true,
                     "targetId": "ed94-1b43-5996-5077",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "03ff-536f-c016-5604",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -9731,16 +9411,6 @@
                     "import": true,
                     "targetId": "2a88-f711-428e-5cc7",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "9cb2-ba36-3e8a-5339",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -9788,16 +9458,6 @@
                     "import": true,
                     "targetId": "4816-3876-ccf2-5aa8",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "8b0f-0311-9c20-5aca",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -9832,16 +9492,6 @@
                     "import": true,
                     "targetId": "48a4-7fe8-b50d-5f82",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "ddab-1f1a-aee6-5acb",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -10348,16 +9998,6 @@
                     "import": true,
                     "targetId": "1ded-e396-b7b0-5447",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "348d-6584-8ffe-5494",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -10368,16 +10008,6 @@
                     "import": true,
                     "targetId": "5774-e6bb-46ce-50c2",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "6af5-b04d-405e-547e",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -10394,16 +10024,6 @@
                     "import": true,
                     "targetId": "a196-7582-d14c-5e16",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "4bd9-2000-2c69-53f0",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -10447,16 +10067,6 @@
                     "import": true,
                     "targetId": "4816-3876-ccf2-5aa8",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "9a27-46eb-6464-5ff6",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -11037,16 +10647,6 @@
                     "import": true,
                     "targetId": "ed94-1b43-5996-5077",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "7b03-0c0c-6ef1-54c7",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -11057,16 +10657,6 @@
                     "import": true,
                     "targetId": "914e-69cd-0b1e-51e1",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "09fb-b7de-0274-58a5",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -11130,16 +10720,6 @@
                     "import": true,
                     "targetId": "2a88-f711-428e-5cc7",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "8dfe-8f76-454a-5be4",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -11910,16 +11490,6 @@
                     "import": true,
                     "targetId": "ed94-1b43-5996-5077",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "6ea9-657d-9b07-51ac",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -11930,16 +11500,6 @@
                     "import": true,
                     "targetId": "97ab-4ec7-9151-51db",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "5545-6f2b-85a3-5f61",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -12037,16 +11597,6 @@
                     "import": true,
                     "targetId": "2a88-f711-428e-5cc7",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "2bc8-8a96-e61c-563a",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -12094,16 +11644,6 @@
                     "import": true,
                     "targetId": "5a41-9b7f-6c7e-5e15",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "96dd-cd97-e29c-5bb2",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -12138,16 +11678,6 @@
                     "import": true,
                     "targetId": "e0dd-0bbb-7d85-5554",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "89ce-1919-f603-5e57",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 3
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -12182,16 +11712,6 @@
                     "import": true,
                     "targetId": "9256-0119-5604-5690",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "de40-0482-e882-5549",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -12208,16 +11728,6 @@
                     "import": true,
                     "targetId": "6275-909b-4306-5e7e",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "eb8f-d27e-cd2e-5d09",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -12818,16 +12328,6 @@
                     "import": true,
                     "targetId": "ed94-1b43-5996-5077",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "6360-7bae-6805-57e3",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -12838,16 +12338,6 @@
                     "import": true,
                     "targetId": "97ab-4ec7-9151-51db",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "885c-6f64-aa26-5456",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -12911,16 +12401,6 @@
                     "import": true,
                     "targetId": "2a88-f711-428e-5cc7",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "4fb8-6960-31aa-57c4",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -12968,16 +12448,6 @@
                     "import": true,
                     "targetId": "5a41-9b7f-6c7e-5e15",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "c291-9178-3397-5765",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -13012,16 +12482,6 @@
                     "import": true,
                     "targetId": "e0dd-0bbb-7d85-5554",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "6e16-6c88-a1b4-5fde",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 3
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -13633,16 +13093,6 @@
                     "import": true,
                     "targetId": "a8c2-e26e-cb90-57c8",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "ab8f-dd14-e8c6-5d02",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -13653,16 +13103,6 @@
                     "import": true,
                     "targetId": "1b3e-f436-4084-5515",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "7ec2-8741-3847-5cf9",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 2
                   }
                 ],
@@ -13699,16 +13139,6 @@
                     "import": true,
                     "targetId": "1ded-e396-b7b0-5447",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "a333-8846-bd86-56f8",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -13719,16 +13149,6 @@
                     "import": true,
                     "targetId": "824a-b91e-a16f-54a5",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "1ea1-cb53-1c26-535e",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -13745,16 +13165,6 @@
                     "import": true,
                     "targetId": "5774-e6bb-46ce-50c2",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "8993-277e-5948-5bf5",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -13771,16 +13181,6 @@
                     "import": true,
                     "targetId": "a196-7582-d14c-5e16",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "a870-fee7-cc23-5003",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -13824,16 +13224,6 @@
                     "import": true,
                     "targetId": "59dc-6e43-e42b-5479",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "7c1a-60fb-a2e9-5bde",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -13850,16 +13240,6 @@
                     "import": true,
                     "targetId": "5a41-9b7f-6c7e-5e15",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "085e-cefe-320e-53d5",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -13894,16 +13274,6 @@
                     "import": true,
                     "targetId": "e0dd-0bbb-7d85-5554",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "2e2b-544b-629f-5587",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 3
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -14386,16 +13756,6 @@
                     "import": true,
                     "targetId": "2a88-f711-428e-5cc7",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "6b92-a4d0-ffb8-5a48",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -14406,16 +13766,6 @@
                     "import": true,
                     "targetId": "a8c2-e26e-cb90-57c8",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "bb18-715a-c5cc-5dde",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -14469,16 +13819,6 @@
                     "import": true,
                     "targetId": "f96c-d6d2-93ee-5b40",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "e9a7-b255-1dd3-5b78",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 3
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -14884,16 +14224,6 @@
                     "import": true,
                     "targetId": "ed94-1b43-5996-5077",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "1bae-bb8e-bbe8-5f22",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -14941,16 +14271,6 @@
                     "import": true,
                     "targetId": "2a88-f711-428e-5cc7",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "22b3-2ee8-1dda-55b3",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -15398,16 +14718,6 @@
                     "import": true,
                     "targetId": "2a88-f711-428e-5cc7",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "b0a4-28ea-e04a-591c",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -15810,16 +15120,6 @@
                     "import": true,
                     "targetId": "19c4-8101-2f04-5559",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "a82e-0f50-1f06-57fe",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 2
                   }
                 ],
@@ -15896,16 +15196,6 @@
                             "value": "choppa"
                           }
                         ]
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "id": "afc9-cb33-0f39-556f",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
                       }
                     ],
                     "sortIndex": 1,
@@ -16970,16 +16260,6 @@
                     "import": true,
                     "targetId": "ed94-1b43-5996-5077",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "d68a-fbc1-7ecd-51df",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -17037,16 +16317,6 @@
                     "import": true,
                     "targetId": "2a88-f711-428e-5cc7",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "d177-ecc0-b79c-5064",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -17094,16 +16364,6 @@
                     "import": true,
                     "targetId": "9372-1f2b-4b30-5c2a",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "8400-cf89-ca94-50d5",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -17599,16 +16859,6 @@
                     "import": true,
                     "targetId": "ed94-1b43-5996-5077",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "a9db-3bfe-538e-5cd8",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -17656,16 +16906,6 @@
                     "import": true,
                     "targetId": "9372-1f2b-4b30-5c2a",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "6672-6ca3-16d5-52c8",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -18129,16 +17369,6 @@
                     "import": true,
                     "targetId": "9372-1f2b-4b30-5c2a",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "a511-529a-af18-564b",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -18586,16 +17816,6 @@
                     "import": true,
                     "targetId": "7d20-006a-70b7-5411",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "5ae4-63b9-3da8-5fd7",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -18681,16 +17901,6 @@
                         ]
                       }
                     ],
-                    "constraints": [
-                      {
-                        "id": "e661-61f5-8933-57a4",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -18766,16 +17976,6 @@
                             "value": "power klaw"
                           }
                         ]
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "id": "0d46-3386-991e-5c1a",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
                       }
                     ],
                     "sortIndex": 2
@@ -18854,16 +18054,6 @@
                         ]
                       }
                     ],
-                    "constraints": [
-                      {
-                        "id": "ccf3-0c11-370e-564f",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 3
                   }
                 ],
@@ -18900,16 +18090,6 @@
                     "import": true,
                     "targetId": "9372-1f2b-4b30-5c2a",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "13d7-1e70-f912-5177",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -19886,16 +19066,6 @@
                     "import": true,
                     "targetId": "ed94-1b43-5996-5077",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "ec86-0ba8-bf61-5b13",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -19943,16 +19113,6 @@
                     "import": true,
                     "targetId": "2a88-f711-428e-5cc7",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "8666-9b7f-57de-56be",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -20937,16 +20097,6 @@
                     "import": true,
                     "targetId": "ed94-1b43-5996-5077",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "f417-ef60-f63a-510b",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -20994,16 +20144,6 @@
                     "import": true,
                     "targetId": "2a88-f711-428e-5cc7",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "322c-5dcb-e4f2-5270",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -21849,16 +20989,6 @@
                     "import": true,
                     "targetId": "19c4-8101-2f04-5559",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "74ce-3411-f59a-50e1",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -22475,16 +21605,6 @@
                     "import": true,
                     "targetId": "19c4-8101-2f04-5559",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "18db-4187-c405-5fba",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 20
-                      }
-                    ],
                     "sortIndex": 1
                   }
                 ],
@@ -22933,16 +22053,6 @@
                     "import": true,
                     "targetId": "ed94-1b43-5996-5077",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "7707-67a0-6b98-556b",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -22990,16 +22100,6 @@
                     "import": true,
                     "targetId": "2a88-f711-428e-5cc7",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "875e-4473-5950-5913",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -23903,16 +23003,6 @@
                     "import": true,
                     "targetId": "bcdd-5a48-23ba-52d2",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "331e-24af-09fb-5b7b",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -24314,16 +23404,6 @@
                     "import": true,
                     "targetId": "bcdd-5a48-23ba-52d2",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "2452-843d-bf12-5852",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -25111,16 +24191,6 @@
                         ]
                       }
                     ],
-                    "constraints": [
-                      {
-                        "id": "cb1e-02c7-15c1-5fba",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   }
@@ -25593,16 +24663,6 @@
                     "import": true,
                     "targetId": "2910-9d4b-d4a4-50a1",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "e163-4633-4721-599f",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -25619,16 +24679,6 @@
                     "import": true,
                     "targetId": "96e3-031c-2139-1335",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "842a-f532-314c-5531",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -26051,16 +25101,6 @@
                             "value": "choppa"
                           }
                         ]
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "id": "aaff-aa81-47af-5e46",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
                       }
                     ],
                     "sortIndex": 1,
@@ -27146,16 +26186,6 @@
                     "import": true,
                     "targetId": "c8f7-6046-1177-543f",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "b7ca-d8e9-b20f-5192",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -27191,16 +26221,6 @@
                     "import": true,
                     "targetId": "43d3-6f10-c9fb-5539",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "640f-ee16-dba1-5f10",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 3
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -27591,16 +26611,6 @@
                     "import": true,
                     "targetId": "2559-2403-5149-52df",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "6f20-7d42-f4f2-5d63",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -27611,16 +26621,6 @@
                     "import": true,
                     "targetId": "bdc4-8c9b-10e5-5d7e",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "e99f-5034-e86a-5b9b",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -27637,16 +26637,6 @@
                     "import": true,
                     "targetId": "65a1-b5a1-e342-5bc9",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "6b87-ea98-7dcd-5938",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -27700,16 +26690,6 @@
                     "import": true,
                     "targetId": "2559-2403-5149-52df",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "051f-a8d3-0100-54ab",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -27720,16 +26700,6 @@
                     "import": true,
                     "targetId": "bdc4-8c9b-10e5-5d7e",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "44c0-6537-9570-57fc",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -27746,16 +26716,6 @@
                     "import": true,
                     "targetId": "65a1-b5a1-e342-5bc9",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "27a9-24c5-cd43-512e",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -29087,16 +28047,6 @@
                     "import": true,
                     "targetId": "e430-4657-3666-55c9",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "8f58-125c-b4a1-5a74",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -29113,16 +28063,6 @@
                     "import": true,
                     "targetId": "38dd-75ff-96d8-565a",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "d441-fa37-95d2-5209",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -29139,16 +28079,6 @@
                     "import": true,
                     "targetId": "5cbf-93ce-8227-5d68",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "f1a1-850a-d737-5132",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -29165,16 +28095,6 @@
                     "import": true,
                     "targetId": "8ae4-3202-084b-5445",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "c811-71f7-029f-566e",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -30061,16 +28981,6 @@
                     "import": true,
                     "targetId": "bcdd-5a48-23ba-52d2",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "2183-4489-9254-57b8",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -30660,16 +29570,6 @@
                     "import": true,
                     "targetId": "67d9-c857-42c7-51f1",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "8da6-edd7-e784-54cf",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -30680,16 +29580,6 @@
                     "import": true,
                     "targetId": "89be-b9b2-7c6e-57ee",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "f457-8f44-a4ef-566c",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -30706,16 +29596,6 @@
                     "import": true,
                     "targetId": "4d69-a105-8467-56e5",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "8184-4224-70e0-515c",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -31117,16 +29997,6 @@
                     "import": true,
                     "targetId": "ac88-bc64-ee3a-5232",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "c866-8af4-a2a0-5405",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -31143,16 +30013,6 @@
                     "import": true,
                     "targetId": "1e1a-599f-3578-5906",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "d8d6-a56a-d595-5dd0",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -31175,16 +30035,6 @@
                         "name": "Point(s)",
                         "typeId": "9893-c379-920b-8982",
                         "value": 0
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "id": "0a52-cde3-d847-57f7",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
                       }
                     ],
                     "sortIndex": 1,
@@ -31224,16 +30074,6 @@
                     "import": true,
                     "targetId": "df51-7d9d-bd22-56d9",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "baa6-9bf3-52a9-5fd3",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
                     "sortIndex": 1
                   },
                   {
@@ -31243,16 +30083,6 @@
                     "import": true,
                     "targetId": "66ab-f7d5-fd91-5869",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "0a87-2573-2f43-5d34",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -31269,16 +30099,6 @@
                     "import": true,
                     "targetId": "ae76-e96d-a8f9-51a9",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "ac2e-0bbf-bc9a-5f5c",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -32453,16 +31273,6 @@
                     "import": true,
                     "targetId": "d4bf-fe9a-116c-59ca",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "4221-b11f-f063-567c",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -32486,16 +31296,6 @@
                     "import": true,
                     "targetId": "32dc-742a-473e-573f",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "6edd-d90e-8e5f-5c71",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -32519,16 +31319,6 @@
                     "import": true,
                     "targetId": "31df-a38c-77f5-5869",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "5809-e572-8707-58bf",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -32600,16 +31390,6 @@
                     "import": true,
                     "targetId": "3e10-103c-319f-5c5b",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "57a0-a57f-54a5-5e22",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -32626,16 +31406,6 @@
                     "import": true,
                     "targetId": "39b9-897a-bb13-5bc8",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "0f9c-8e4f-bb59-53c1",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -32976,16 +31746,6 @@
                     "import": true,
                     "targetId": "d4bf-fe9a-116c-59ca",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "f7a7-e6dd-6910-5e27",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -33009,16 +31769,6 @@
                     "import": true,
                     "targetId": "32dc-742a-473e-573f",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "5dd0-ef5c-683a-5408",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -33042,16 +31792,6 @@
                     "import": true,
                     "targetId": "31df-a38c-77f5-5869",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "fc7e-c622-a258-5bde",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -33123,16 +31863,6 @@
                     "import": true,
                     "targetId": "3e10-103c-319f-5c5b",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "cf9a-01c7-bb41-5aab",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -33149,16 +31879,6 @@
                     "import": true,
                     "targetId": "39b9-897a-bb13-5bc8",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "db28-0abe-9bdf-5391",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -33547,16 +32267,6 @@
                     "import": true,
                     "targetId": "3e10-103c-319f-5c5b",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "838d-079d-7c51-5a0e",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -33573,16 +32283,6 @@
                     "import": true,
                     "targetId": "39b9-897a-bb13-5bc8",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "c438-618d-d767-5c0d",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -34831,16 +33531,6 @@
                     "import": true,
                     "targetId": "526f-d342-bff5-5dea",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "6d5e-cc46-1e79-5b7d",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 2
                   },
                   {
@@ -34850,16 +33540,6 @@
                     "import": true,
                     "targetId": "19c4-8101-2f04-5559",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "7571-48e7-1c8f-57a3",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 3
                   }
                 ],
@@ -34936,16 +33616,6 @@
                             "value": "choppa"
                           }
                         ]
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "id": "dc3b-dac2-d29b-5b37",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
                       }
                     ],
                     "sortIndex": 1,
@@ -35595,16 +34265,6 @@
                     "import": true,
                     "targetId": "ed94-1b43-5996-5077",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "7c34-9174-f19f-5386",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -35652,16 +34312,6 @@
                     "import": true,
                     "targetId": "2a88-f711-428e-5cc7",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "d219-022f-f300-5346",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -36334,16 +34984,6 @@
                     "import": true,
                     "targetId": "f487-49f9-da50-5fc1",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "5aef-3453-c889-513a",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -36354,16 +34994,6 @@
                     "import": true,
                     "targetId": "f750-e4d8-bec1-5408",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "c687-fc88-6db9-5b03",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 2
                   },
                   {
@@ -36373,16 +35003,6 @@
                     "import": true,
                     "targetId": "824a-b91e-a16f-54a5",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "f012-19e9-5185-572e",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 3
                   }
                 ],
@@ -36875,16 +35495,6 @@
                     "import": true,
                     "targetId": "e5e7-90cd-8ca2-56f0",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "2e9c-50db-4dd3-56a8",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -37424,16 +36034,6 @@
                     "import": true,
                     "targetId": "2a88-f711-428e-5cc7",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "460d-1235-7e47-5a58",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -37444,16 +36044,6 @@
                     "import": true,
                     "targetId": "ed94-1b43-5996-5077",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "93ee-9cb7-875b-59de",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 2
                   }
                 ],
@@ -37996,16 +36586,6 @@
                     "import": true,
                     "targetId": "2a88-f711-428e-5cc7",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "e782-dadb-b853-56c0",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -38461,16 +37041,6 @@
                     "import": true,
                     "targetId": "f750-e4d8-bec1-5408",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "af5c-65df-36c9-5ccc",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -38481,16 +37051,6 @@
                     "import": true,
                     "targetId": "f487-49f9-da50-5fc1",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "76a7-ae0d-1cb5-5104",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 2
                   }
                 ],
@@ -38832,16 +37392,6 @@
                     "import": true,
                     "targetId": "f750-e4d8-bec1-5408",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "c5bc-a461-8846-5b5a",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -38852,16 +37402,6 @@
                     "import": true,
                     "targetId": "f487-49f9-da50-5fc1",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "b5f3-23f3-2263-5a1a",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 2
                   },
                   {
@@ -38871,16 +37411,6 @@
                     "import": true,
                     "targetId": "c2b6-66d3-bcf6-5d2e",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "3f27-f35d-9b79-5fab",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -39192,16 +37722,6 @@
                     "import": true,
                     "targetId": "2a3e-4b99-a9a2-5806",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "9b8f-0d7e-c89d-521f",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -39991,16 +38511,6 @@
                         ]
                       }
                     ],
-                    "constraints": [
-                      {
-                        "id": "6529-4362-2f89-5e76",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -40078,16 +38588,6 @@
                         ]
                       }
                     ],
-                    "constraints": [
-                      {
-                        "id": "fd41-1269-3ff5-5a04",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 2
                   }
                 ],
@@ -40125,16 +38625,6 @@
                     "import": true,
                     "targetId": "54a2-ab84-a1bc-52dd",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "3dbc-4609-2c87-53aa",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 6
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -40496,16 +38986,6 @@
                         ]
                       }
                     ],
-                    "constraints": [
-                      {
-                        "id": "4918-55a0-ea05-509d",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -40583,16 +39063,6 @@
                         ]
                       }
                     ],
-                    "constraints": [
-                      {
-                        "id": "88f5-423a-18e2-5693",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 2
                   }
                 ],
@@ -40630,16 +39100,6 @@
                     "import": true,
                     "targetId": "54a2-ab84-a1bc-52dd",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "1f5a-86ad-ddfe-506d",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 6
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -40952,16 +39412,6 @@
                     "import": true,
                     "targetId": "d4bf-fe9a-116c-59ca",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "04ea-0978-ea52-5199",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -40985,16 +39435,6 @@
                     "import": true,
                     "targetId": "32dc-742a-473e-573f",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "47a9-84b7-66f8-5bcf",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -41018,16 +39458,6 @@
                     "import": true,
                     "targetId": "31df-a38c-77f5-5869",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "06db-a30e-d9a9-53f7",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -41051,16 +39481,6 @@
                     "import": true,
                     "targetId": "c2b6-66d3-bcf6-5d2e",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "5bea-3914-ac08-5991",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -41084,16 +39504,6 @@
                     "import": true,
                     "targetId": "824a-b91e-a16f-54a5",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "5f71-f903-8894-56f4",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -41193,16 +39603,6 @@
                         ]
                       }
                     ],
-                    "constraints": [
-                      {
-                        "id": "1ab9-1430-e6f6-5559",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 6
                   }
                 ],
@@ -41231,16 +39631,6 @@
                     "import": true,
                     "targetId": "d4bf-fe9a-116c-59ca",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "efb3-4142-0470-5d0b",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -41264,16 +39654,6 @@
                     "import": true,
                     "targetId": "32dc-742a-473e-573f",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "6407-ab64-c23d-5d3f",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -41297,16 +39677,6 @@
                     "import": true,
                     "targetId": "31df-a38c-77f5-5869",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "8309-e7d2-0290-51dd",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -41378,16 +39748,6 @@
                     "import": true,
                     "targetId": "f487-49f9-da50-5fc1",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "fc8a-5f42-7807-5b75",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 3
-                      }
-                    ],
                     "modifiers": [
                       {
                         "field": "name",
@@ -41433,16 +39793,6 @@
                     "import": true,
                     "targetId": "02e9-a71a-1018-5c36",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "06cc-fdab-249c-5f56",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 3
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -41478,16 +39828,6 @@
                     "import": true,
                     "targetId": "43d3-6f10-c9fb-5539",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "b620-db06-8933-5dd3",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -41530,16 +39870,6 @@
                     "import": true,
                     "targetId": "3e10-103c-319f-5c5b",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "d01f-eb20-3579-5d9e",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -41556,16 +39886,6 @@
                     "import": true,
                     "targetId": "39b9-897a-bb13-5bc8",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "88a4-0422-42f7-570c",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -41582,16 +39902,6 @@
                     "import": true,
                     "targetId": "43c4-79d3-8bd7-5c8b",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "96c5-ada5-b99d-5961",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -42208,16 +40518,6 @@
                     "import": true,
                     "targetId": "8ad9-f66a-7da2-563a",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "5250-90b6-c581-55dc",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "modifiers": [
                       {
                         "field": "name",
@@ -42235,16 +40535,6 @@
                     "import": true,
                     "targetId": "17d7-bb97-9e51-5e1a",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "d348-2660-b20f-56b6",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -42325,16 +40615,6 @@
                     "import": true,
                     "targetId": "3e10-103c-319f-5c5b",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "dc51-ffeb-786d-5f14",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -42351,16 +40631,6 @@
                     "import": true,
                     "targetId": "39b9-897a-bb13-5bc8",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "3614-a1a8-a726-5cb0",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -42688,16 +40958,6 @@
                     "import": true,
                     "targetId": "d4bf-fe9a-116c-59ca",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "6859-c920-ac57-50c7",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -42721,16 +40981,6 @@
                     "import": true,
                     "targetId": "32dc-742a-473e-573f",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "8a3b-131e-0a2f-59c9",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -42754,16 +41004,6 @@
                     "import": true,
                     "targetId": "31df-a38c-77f5-5869",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "850e-a820-8870-50af",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -43271,16 +41511,6 @@
                     "import": true,
                     "targetId": "c242-c397-d5c3-537a",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "8f5a-1e66-353c-5d16",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "modifiers": [
                       {
                         "field": "name",
@@ -43298,16 +41528,6 @@
                     "import": true,
                     "targetId": "8ad9-f66a-7da2-563a",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "8e3c-4f04-b981-5237",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -43388,16 +41608,6 @@
                     "import": true,
                     "targetId": "3e10-103c-319f-5c5b",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "5d91-c410-25bf-574c",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -43414,16 +41624,6 @@
                     "import": true,
                     "targetId": "39b9-897a-bb13-5bc8",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "4f3e-1fe7-608c-5606",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -44383,16 +42583,6 @@
                     "import": true,
                     "targetId": "f750-e4d8-bec1-5408",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "535b-fd88-72ef-5b2f",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -44416,16 +42606,6 @@
                     "import": true,
                     "targetId": "f487-49f9-da50-5fc1",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "b881-2273-7d92-57c1",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -44449,16 +42629,6 @@
                     "import": true,
                     "targetId": "7e7f-8c1a-4b56-5ed0",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "41b2-5041-bd4d-5bfa",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -44482,16 +42652,6 @@
                     "import": true,
                     "targetId": "ea53-2092-d277-5537",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "292a-f0b1-7d16-52a2",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -44515,16 +42675,6 @@
                     "import": true,
                     "targetId": "97b2-17b9-31ff-50cd",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "0355-0e0c-91cc-503e",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -44567,16 +42717,6 @@
                     "import": true,
                     "targetId": "c009-06de-b3a7-5d0c",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "ae85-5707-e20a-5145",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -44600,16 +42740,6 @@
                     "import": true,
                     "targetId": "bdc4-8c9b-10e5-5d7e",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "b8bb-4657-13fc-5f7e",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -44633,16 +42763,6 @@
                     "import": true,
                     "targetId": "0910-bce8-b93f-5a2d",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "e529-4276-7d35-5171",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -44666,16 +42786,6 @@
                     "import": true,
                     "targetId": "824a-b91e-a16f-54a5",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "1067-277e-a892-5bc2",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -44699,16 +42809,6 @@
                     "import": true,
                     "targetId": "c2b6-66d3-bcf6-5d2e",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "76ad-8dca-2780-5a58",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -44751,16 +42851,6 @@
                     "import": true,
                     "targetId": "c009-06de-b3a7-5d0c",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "29cf-0d5f-fec9-54e6",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -44784,16 +42874,6 @@
                     "import": true,
                     "targetId": "bdc4-8c9b-10e5-5d7e",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "a110-7073-471d-52cf",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -44817,16 +42897,6 @@
                     "import": true,
                     "targetId": "0910-bce8-b93f-5a2d",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "21de-d379-4d27-5baa",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -44850,16 +42920,6 @@
                     "import": true,
                     "targetId": "824a-b91e-a16f-54a5",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "f63e-e57c-cf23-599a",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -44883,16 +42943,6 @@
                     "import": true,
                     "targetId": "c2b6-66d3-bcf6-5d2e",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "b807-5026-118f-5b0c",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -44935,16 +42985,6 @@
                     "import": true,
                     "targetId": "c009-06de-b3a7-5d0c",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "8589-280f-78fc-5edc",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -44968,16 +43008,6 @@
                     "import": true,
                     "targetId": "bdc4-8c9b-10e5-5d7e",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "2835-fda5-261c-5245",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -45001,16 +43031,6 @@
                     "import": true,
                     "targetId": "0910-bce8-b93f-5a2d",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "1c98-3318-1b1d-5d7b",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -45034,16 +43054,6 @@
                     "import": true,
                     "targetId": "824a-b91e-a16f-54a5",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "0f98-d2fe-5819-5778",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -45067,16 +43077,6 @@
                     "import": true,
                     "targetId": "c2b6-66d3-bcf6-5d2e",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "324b-115c-dbfe-516a",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -45119,16 +43119,6 @@
                     "import": true,
                     "targetId": "19c4-8101-2f04-5559",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "cc36-cea9-564b-5b43",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -46178,16 +44168,6 @@
                     "import": true,
                     "targetId": "a2b4-ba48-528c-50ff",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "6081-7c61-2434-5ac2",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -47888,16 +45868,6 @@
                     "import": true,
                     "targetId": "6875-2467-ad6a-5eca",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "01ce-4a8d-f315-57fd",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
                     "sortIndex": 3
                   }
                 ],
@@ -47976,16 +45946,6 @@
                         ]
                       }
                     ],
-                    "constraints": [
-                      {
-                        "id": "0f4f-70b7-b70a-5cfe",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
                     "sortIndex": 1
                   },
                   {
@@ -48062,16 +46022,6 @@
                         ]
                       }
                     ],
-                    "constraints": [
-                      {
-                        "id": "dc73-0cde-c2a8-50b6",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
                     "sortIndex": 2
                   }
                 ],
@@ -48107,16 +46057,6 @@
                     "import": true,
                     "targetId": "c635-53db-52b5-5eb6",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "26e7-34b7-861e-559a",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 2
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -48181,16 +46121,6 @@
                         ]
                       }
                     ],
-                    "constraints": [
-                      {
-                        "id": "3e11-adfe-d7a6-5c73",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1
                   },
                   {
@@ -48221,16 +46151,6 @@
                             "value": "Gargant Deflektor (2)"
                           }
                         ]
-                      }
-                    ],
-                    "constraints": [
-                      {
-                        "id": "eb24-6af2-b647-52a0",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
                       }
                     ],
                     "sortIndex": 2
@@ -49182,16 +47102,6 @@
                         ]
                       }
                     ],
-                    "constraints": [
-                      {
-                        "id": "7198-8d43-cf57-5cc5",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   }
@@ -49251,16 +47161,6 @@
                     "import": true,
                     "targetId": "3e10-103c-319f-5c5b",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "bf78-301b-7a78-5527",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -49271,16 +47171,6 @@
                     "import": true,
                     "targetId": "39b9-897a-bb13-5bc8",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "70ca-bba3-a807-5d24",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -49765,16 +47655,6 @@
                         ]
                       }
                     ],
-                    "constraints": [
-                      {
-                        "id": "33d9-69ab-bf1c-5571",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   }
@@ -49834,16 +47714,6 @@
                     "import": true,
                     "targetId": "3e10-103c-319f-5c5b",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "9635-123e-c319-5ff5",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -49854,16 +47724,6 @@
                     "import": true,
                     "targetId": "39b9-897a-bb13-5bc8",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "9efe-cd55-8aab-5f1d",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -50301,16 +48161,6 @@
                         ]
                       }
                     ],
-                    "constraints": [
-                      {
-                        "id": "cb46-e899-d0c6-5563",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   }
@@ -50370,16 +48220,6 @@
                     "import": true,
                     "targetId": "3e10-103c-319f-5c5b",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "6cda-3039-67ba-59a7",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "sortIndex": 1,
                     "defaultAmount": 1
                   },
@@ -50390,16 +48230,6 @@
                     "import": true,
                     "targetId": "39b9-897a-bb13-5bc8",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "b8ad-1a68-81f2-567e",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -51146,16 +48976,6 @@
                     "import": true,
                     "targetId": "b3e2-18c9-0c9a-58fa",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "f4e3-365c-a44e-5d83",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 3
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -51179,16 +48999,6 @@
                     "import": true,
                     "targetId": "c242-c397-d5c3-537a",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "b25c-3638-37c6-581b",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 3
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -51212,16 +49022,6 @@
                     "import": true,
                     "targetId": "ae76-e96d-a8f9-51a9",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "9d86-0f74-b20e-5eed",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 3
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -51245,16 +49045,6 @@
                     "import": true,
                     "targetId": "9e9a-2e60-82b3-583b",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "1bf2-32e7-dd9b-5963",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 3
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
@@ -51278,16 +49068,6 @@
                     "import": true,
                     "targetId": "8ad9-f66a-7da2-563a",
                     "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "366a-50ad-fba0-5e52",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 3
-                      }
-                    ],
                     "costs": [
                       {
                         "name": "Point(s)",
